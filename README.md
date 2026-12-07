@@ -63,6 +63,10 @@ push ke `main`. Pastikan GitHub Actions memiliki izin menulis ke repository.
 Setelah workflow pertama selesai, periksa **Settings → Pages** dan pastikan
 branch `gh-pages` digunakan sebagai sumber publikasi.
 
+## Bobot UTS Minggu 8
+
+Makalah pra-UTS berbobot **10%**, dan masing-masing sesi **1, 2a, 2b, 3a, 3b berbobot 18%**. Nilai akhir /100 = `0,10 × nilai makalah + 0,18 × jumlah nilai kelima sesi`. Hitung hanya ketika seluruh komponen sah tersedia; BT bukan nol. Lihat [ketentuan penilaian UTS](includes/uts-penilaian.md) dan [portfolio Minggu 8](portfolio/week-08.qmd).
+
 ## Aturan assessment
 
 - Nilai perilaku yang dapat diamati, bukan personality mahasiswa.
@@ -70,3 +74,7 @@ branch `gh-pages` digunakan sebagai sumber publikasi.
 - Bedakan kontribusi individual dari hasil kelompok.
 - Minta deklarasi penggunaan AI.
 - Berikan satu prioritas perbaikan yang dapat diuji melalui replay atau evidence berikutnya.
+
+## UAS KIPP Triune Academic Commons
+
+Proyek kelas AI for Academic Work. Baca [panduan UAS](lk/lk-UAS/index.qmd), [portfolio](portfolio/UAS/index.qmd), dan [rubrik usulan](assessment/uas.qmd). Gunakan repositori Triune resmi yang diumumkan koordinator untuk kontribusi dan PR.

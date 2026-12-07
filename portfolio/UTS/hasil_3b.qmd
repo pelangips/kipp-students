@@ -46,7 +46,7 @@ Tujuan Tindakan:
 
 ## Dugaan awal profil target dan rencana
 
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+| TAIDA | Status/target | Aspek A/K/S yang relevan | Repertoar yang tampak | Bukti hasil |
 |---|---|---|---|---|
 | Target | Budi (K3-02) | Parallel running & operational safety | Empathy & validation alur lama | Budi melunak & cerita masalah |
 | Attention | Sikap protektif pada cara lama | Validasi alur lama (A) | "Saya sangat setuju dengan Bapak..." | Budi menceritakan penumpukan chat |
@@ -101,6 +101,7 @@ Tujuan Tindakan:
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
 | U003 | Protektif/Ragu (A) | Validasi & apresiasi keberhasilan alur lama | Budi menceritakan penumpukan chat FAQ | A membaik, K terdiagnosa | Menyajikan perbandingan alur & transparansi |
 | U005 | Butuh Kepastian SOP (A/K/S) | Checklist H-3, Matrix Responsibility, & Emergency Off | Budi merasa tenang & setuju jadwal Kamis | A, K, & S meningkat pesat | Menyiapkan panduan eksekusi |
@@ -108,6 +109,7 @@ Tujuan Tindakan:
 
 ## Pengaruh pesan personal dan kualitas relasi
 
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
 | U003 | "Sistem yang Bapak jalankan sekarang terbukti sudah berhasil... Saya sama sekali tidak berniat mengubah atau membongkar..." | Raut wajah melunak, mau menceritakan masalah internal | Rendah → Tinggi | Pertahanan diri berkurang, rasa aman terbangun |
