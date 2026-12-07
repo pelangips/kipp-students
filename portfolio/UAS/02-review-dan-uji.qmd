@@ -4,12 +4,18 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** P-P01 (06.03.01) — [artefak dan dokumentasi pengujian](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd), [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim, 6 Desember 2026 | Aqila Zahra Athaya (Tim 12) memberikan *Request changes* pada commit `b6d2225`: tanggal uji tidak konsisten; deklarasi pencarian literatur tidak didukung dokumentasi; penghitungan klarifikasi V3 berbeda antarversi; bukti uji pengguna eksternal belum tercantum. | Tanggal uji P-P01 diseragamkan menjadi 4 Desember 2026; klaim pencarian literatur dihapus; klarifikasi dihitung per butir bernomor/bullet dan V3 dinilai ulang; hasil uji U01–U02 ditambahkan. Reviewer memberikan approval pada 6 Desember. | Aqila (review); Pelangi (revisi dan tanggapan). [Percakapan PR](https://github.com/azral1962/kipp-triune-academic-commons/pull/30), [commit revisi](https://github.com/azral1962/kipp-triune-academic-commons/commit/0d212c4). |
+| Uji pengguna di luar tim, 4 Desember 2026 | U01 dan U02 mencoba prompt v0.2 dengan masalah akademik pribadi. U01 merasa terbantu mengidentifikasi akar penyebab dan tertarik pada tanggapan AI. U02 merasa terbantu mengidentifikasi akar penyebab saat kewalahan menghadapi tugas menjelang UAS. | Umpan balik kualitatif didokumentasikan pada bagian peer review, uji pengguna, dan refleksi. Tidak ada klaim peningkatan kemampuan terukur karena durasi dan transkrip tidak tersedia. | U01 dan U02 (anonim); Pelangi (dokumentasi). [P-P01](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd). |
+| Uji skenario internal, 4 Desember 2026 | T1–T3 diuji menggunakan Claude Sonnet 5.5, dengan masukan sama untuk kedua versi dan satu kali pengujian per pasangan versi-skenario. v0.1 lulus penuh 0/3; v0.2 lulus penuh 2/3. | v0.2 memperjelas M1–M3, aturan berhenti, batas klarifikasi, label [F]/[A]/[H], batas panjang dan rujukan pihak berwenang. T1 masih sekitar 370 kata dan label belum menyeluruh. | Tim 11 (uji internal); Pelangi (penilaian dan dokumentasi). [Hasil pengujian](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd). |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Sumber dan deklarasi AI
+
+- **Sumber yang diperiksa:** K-P01 untuk kriteria problem statement; masukan T1–T3 dan keluaran asli model untuk penilaian V1–V6; catatan umpan balik U01–U02; serta komentar reviewer pada PR #30. P-P01 tidak mencantumkan pencarian literatur sebagai penggunaan AI setelah revisi.
+- **Alat dan tujuan:** AI generatif membantu menyusun draf prompt, skenario, dan draf penilaian. Claude Sonnet 5.5 digunakan untuk pengujian pada 4 Desember 2026. ChatGPT membantu penyusunan draf dokumentasi UAS ini.
+- **Keluaran yang dipakai/ditolak:** draf digunakan setelah diperiksa. Keluaran asli uji dipertahankan sebagai bukti, termasuk keluaran yang gagal; analisis yang melanjutkan asumsi tanpa masukan cukup tidak dianggap sebagai keluaran yang layak digunakan.
+- **Pemeriksaan manusia:** penanggung jawab Prompt mencocokkan penilaian dengan masukan dan keluaran asli, serta memeriksa ulang V3 setelah review. Dokumentasi UAS ini perlu diperiksa kembali oleh saya sebelum dikumpulkan.
+- **Privasi dan keterbatasan:** identitas pengguna, nilai dan nama mata kuliah tidak dipublikasikan. Uji hanya melibatkan satu model, tiga skenario dengan satu kali pengulangan per versi-skenario, dan dua pengguna eksternal. Tidak ada baseline tanpa prompt khusus; v0.1 menjadi pembanding. Hasil tidak membuktikan efektivitas umum.

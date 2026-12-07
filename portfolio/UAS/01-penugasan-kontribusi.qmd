@@ -4,11 +4,14 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 11 — T06: AI for Academic Problem Solving, semester 3 mata kuliah II2100 KIPP. [Repositori resmi](https://github.com/azral1962/kipp-triune-academic-commons).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| P-P01 (06.03.01) — [Problem Framing and Root Cause Analyst](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd) | Wawancara tim melalui chat pada 3 Desember 2026 terhadap tiga mahasiswa tahun kedua: R01 mengalami kesulitan memahami materi dan terbantu oleh teman serta AI dalam pengerjaan laporan; R02 menghadapi tenggat berdekatan dan materi tertinggal, serta membutuhkan penjelasan runtut; R03 mengalami kebuntuan ketika mengerjakan sistem kompleks sekaligus dan mencoba memecah pekerjaan menjadi bagian kecil. Temuan menunjukkan kebutuhan untuk membingkai masalah sebelum memilih solusi. | Pelangi Putri Sanyoto (18225027) — penanggung jawab Prompt Tim 11: menyusun prompt v0.1 dan v0.2, kriteria validasi V1–V6, dokumentasi skenario T1–T3, hasil uji pengguna, dan revisi berdasarkan peer review. | [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30); issue khusus belum teridentifikasi. | Revisi selesai; review Tim 12 disetujui 6 Desember 2026; PR merged 7 Desember 2026. Kendala tersisa: keluaran T1 melampaui 350 kata dan pelabelan fakta/asumsi/hipotesis belum konsisten. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+## Kontribusi individual
+
+Saya bertanggung jawab atas P-P01 yang mendukung tahap Perceive dan Understand dalam PUDAL. Artefak terhubung dengan K-P01 sebagai landasan konsep, S-P01 sebagai latihan analisis, dan P-P02 sebagai kelanjutan tahap Decide. Kontribusi saya dapat diperiksa melalui [lima commit pada PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30/commits), termasuk [commit revisi berdasarkan review Tim 12](https://github.com/azral1962/kipp-triune-academic-commons/commit/0d212c4).
+
+Bukti discovery berasal dari catatan wawancara tim tanggal 3 Desember 2026. Identitas responden dan nama mata kuliah tidak dipublikasikan. Pembagian peran anggota lain tidak dicantumkan di halaman ini karena fokusnya adalah kontribusi individual saya.

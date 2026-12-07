@@ -1,0 +1,95 @@
+---
+title: "Tugas Selesai, Apakah Kita Sudah Belajar?"
+subtitle: "TAIDA untuk membangun kemandirian pemecahan masalah akademik berbantuan AI"
+author: "Pelangi Putri Sanyoto"
+lang: id
+---
+
+## Abstrak
+
+Kemudahan memperoleh jawaban dari kecerdasan artifisial (AI) menimbulkan dilema: mahasiswa dapat menyelesaikan pekerjaan tanpa memahami persoalan yang dihadapinya. Tulisan ini mengusulkan penggunaan AI sebagai mitra pemeriksa dalam proses pemecahan masalah akademik, bukan sebagai penentu tindakan. Kerangka komunikasi TAIDA digunakan untuk mengarahkan mahasiswa tahun pertama dan kedua dari kesadaran akan masalah menuju praktik mandiri. Analisis memanfaatkan wawancara tiga mahasiswa tahun kedua pada 3 Desember 2026, dokumentasi artefak Tema 06, serta literatur jurnal mutakhir. Wawancara memperlihatkan variasi hambatan berupa kesulitan memahami materi, tenggat berdekatan, dan kebuntuan memecah pekerjaan kompleks. Paket pembelajaran mengintegrasikan kecerdasan individu, kolektif, dan artifisial melalui siklus PUDAL. Pengujian prompt P-P01 v0.2 menunjukkan dua dari tiga skenario lulus penuh; dua pengguna eksternal melaporkan manfaat secara kualitatif. Temuan terbatas tersebut mendukung kelayakan eksplorasi, bukan efektivitas umum. Ukuran keberhasilan yang diusulkan ialah kemampuan mahasiswa menjelaskan bukti, memilih tindakan, dan mengevaluasi keputusan secara bertanggung jawab.
+
+**Kata kunci:** TAIDA; pemecahan masalah akademik; PUDAL; AI generatif; kemandirian belajar.
+
+## 1. Menetapkan kemampuan yang ingin dibangun (Target dan Attention)
+
+Bayangkan dua mahasiswa sama-sama berhasil mengumpulkan tugas. Mahasiswa pertama memahami mengapa pengerjaannya terhambat dan mampu menjelaskan strategi yang akan digunakan pada tugas berikutnya. Mahasiswa kedua berhasil setelah mengikuti jawaban AI, tetapi tidak dapat menjelaskan alasan strategi itu dipilih. Keduanya menghasilkan pekerjaan selesai, tetapi keberhasilan belajar belum tentu setara. Perbedaan inilah yang menjadi titik berangkat tulisan ini: pemecahan masalah akademik seharusnya meningkatkan kemampuan menghadapi persoalan berikutnya, bukan hanya menuntaskan pekerjaan hari ini.
+
+Eksperimen Bastani et al. (2025) pada matematika sekolah menengah memperlihatkan bahwa bantuan AI tanpa pengaman dapat memperbaiki kinerja ketika AI tersedia, tetapi merugikan kinerja mandiri setelah akses dilepas. Pengaman berupa petunjuk pembelajaran mengurangi dampak negatif tersebut. Konteks penelitian itu berbeda dari kehidupan akademik mahasiswa, sehingga besar pengaruhnya tidak dapat langsung dipindahkan. Namun, penelitian tersebut memperkuat alasan untuk membedakan penyelesaian tugas dari pemerolehan kemampuan.
+
+Tema T06 menargetkan mahasiswa S1 tahun pertama dan kedua agar mampu mengubah persoalan nyata menjadi keputusan yang dapat diuji. Mengikuti Learning Path, target akhirnya ialah laporan PUDAL satu halaman, dilengkapi catatan kendala dan matriks keputusan: satu rumusan masalah, dua hingga tiga dugaan akar penyebab yang diuji, minimal tiga alternatif dengan kriteria berbobot, serta evaluasi tindakan. Rubrik proyek menetapkan sasaran minimal skor tiga pada setiap kriteria. Sebagai pemeriksaan tambahan yang diusulkan dalam tulisan ini, mahasiswa perlu mampu menjelaskan alasan keputusannya tanpa membaca ulang jawaban AI.
+
+## 2. Mengapa satu strategi belum tentu cocok untuk semua (Interest)
+
+Catatan wawancara berbasis percakapan tertulis pada 3 Desember 2026 memperlihatkan bahwa keluhan kewalahan tidak cukup spesifik untuk menentukan bantuan. Tiga mahasiswa tahun kedua menyampaikan pengalaman berbeda. R01 kesulitan memahami materi, meminta bantuan teman, dan melaporkan bahwa tugas akhirnya dapat dikerjakan. AI pernah digunakan melalui pertanyaan umum; bagian laporan dinilai membantu. R02 menghadapi tenggat berdekatan sekaligus materi tertinggal. Ia bekerja terburu-buru bersama bantuan teman, menyelesaikan tugas, tetapi menilai hasilnya kurang maksimal. Dalam persoalan tersebut ia belum meminta bantuan AI. Penjelasan materi dari awal hingga akhir dirasakan paling berguna.
+
+R03 melaporkan kebuntuan ketika berusaha mengerjakan sistem rumit sekaligus. Ia mencatat komponen, memecah pekerjaan, membuat versi dasar yang berjalan, dan membagi waktu. Semua tugas dilaporkan selesai tepat waktu. AI digunakan untuk memperoleh analogi dan merapikan logika, sementara detail akhir tetap diuji sendiri. Pengalaman ini memperlihatkan bentuk bantuan yang tidak identik dengan meminta hasil jadi.
+
+Ketiganya memberikan petunjuk kebutuhan, tetapi tidak membuktikan hubungan sebab-akibat. Kesulitan konseptual pada R01, gabungan ketertinggalan materi dan tenggat pada R02, serta pemecahan pekerjaan pada R03 merupakan arah penyelidikan, bukan diagnosis yang sudah pasti. Jawaban dua responden relatif singkat dan tidak tersedia pengukuran sebelum-sesudah. Wawancara juga tidak menguji P-P01. Karena itu, data tersebut digunakan untuk memahami konteks pengguna, bukan menghitung efektivitas artefak.
+
+K-P01 membantu membedakan gejala, masalah, akar penyebab, dan kendala. Bila mahasiswa langsung meminta AI membuat jadwal, kemungkinan kesenjangan pemahaman dapat terabaikan. Jika masalahnya pemahaman konsep, memperbanyak blok waktu saja belum tentu membantu. Sebaliknya, jika materi sudah dipahami tetapi pekerjaan terlalu kompleks, penjelasan konsep tambahan mungkin bukan kebutuhan utama. Tinjauan Joksimovic et al. (2023) menunjukkan bahwa pemecahan masalah kompleks melibatkan proses afektif, metakognitif, dan sosial; dukungan AI terhadap proses tersebut masih membutuhkan penyelidikan. Artinya, kualitas bantuan perlu dinilai berdasarkan kebutuhan konkret pengguna, bukan sekadar kelancaran bahasa chatbot.
+
+## 3. Membagi peran berpikir, bukan menyerahkan tanggung jawab (Desire)
+
+Paket Tema 06 mengoperasionalkan *Triune Intelligence* dengan membagi peran secara jelas. Individu membawa bukti dan menetapkan tujuan; kolektif menyediakan penjelasan, kritik, serta perspektif alternatif; AI menyusun pertanyaan dan membantu menguji konsistensi penalaran. Ketiganya bekerja dalam siklus PUDAL (*Perceive, Understand, Decide, Act, Learn*). TAIDA mengarahkan perjalanan pembaca menuju penggunaan artefak, sedangkan PUDAL merupakan metode kerja untuk memecahkan persoalan itu sendiri.
+
+Pada Perceive dan Understand, [K-P01](06-01-01-k-p01.qmd) (06.01.01, knowledge) menyediakan kriteria rumusan masalah dan kebutuhan yang belum menyisipkan solusi. [S-P01](06-02-01-s-p01.qmd) (06.02.01, skills) menghubungkan catatan kendala dengan 5 Whys, Ishikawa, Pareto, serta pengujian hipotesis menggunakan data kedua. Frekuensi catatan membantu menentukan fokus pemeriksaan, tetapi tidak dengan sendirinya membuktikan kausalitas.
+
+[P-P01 — Problem Framing and Root Cause Analyst](06-03-01-p-p01%20%284%29.qmd) (06.03.01, AI prompt) berfungsi sebagai pengkritik awal. Mahasiswa memasukkan keluhan, kejadian konkret, serta upaya dan hasilnya. Apabila salah satu masukan belum lengkap, prompt v0.2 menginstruksikan AI bertanya maksimal tiga butir klarifikasi lalu berhenti. Ketika data tersedia, keluaran membedakan fakta [F], asumsi [A], dan hipotesis [H], mengusulkan dua hingga tiga hipotesis serta cara mengujinya. Aturan ini mempertahankan kesempatan mahasiswa menemukan bukti, alih-alih menerima narasi sebab-akibat buatan AI.
+
+Setelah analisis diperiksa, tahap Decide membandingkan minimal tiga alternatif dengan matriks berbobot; bobot ditetapkan sebelum pemberian skor. Act menjalankan alternatif terpilih, dan Learn membandingkan hasil dengan target menggunakan ukuran yang konsisten. [C-P01](06-04-01-c-p01.qmd) (06.04.01, studi kasus) menjelaskan hubungan antartahap, sedangkan [Learning Path](06-academic-problem-solving.qmd) mengatur latihan dan asesmen. Skenario numerik ilustratif C-P01 bukan data wawancara 3 Desember meskipun kode respondennya serupa. Tidak ada angka ilustrasi yang dipakai sebagai temuan empiris tulisan ini.
+
+Pendekatan ini sejalan dengan penelitian Zhou et al. (2025) mengenai bantuan terstruktur ChatGPT dalam pemecahan masalah matematika mahasiswa. Penelitian pada 29 mahasiswa menemukan peningkatan kinerja dan perbedaan pola keterlibatan interpretatif serta evaluatif antarkelompok kinerja. Lin et al. (2026), melalui kuasi-eksperimen pada 83 mahasiswa, juga melaporkan lebih banyak perilaku pemantauan pembelajaran ketika interaksi AI dipandu rangkaian pertanyaan dibandingkan pertanyaan bebas. Kedua penelitian mendukung alasan pedagogis merancang bantuan bertahap, bukan menguji PUDAL atau menjamin hasil yang sama pada T06.
+
+## 4. Seberapa kuat bukti bahwa paket ini membantu? (Desire)
+
+Dokumentasi P-P01 mencatat uji tiga skenario pada 4 Desember 2026. Versi awal tidak lulus penuh pada ketiganya; versi 0.2 lulus penuh pada T2 dan T3. T1 masih melampaui batas 350 kata (sekitar 370 kata) dan pelabelan fakta, asumsi, serta hipotesis belum konsisten. Perbaikan perilaku prompt menunjukkan bahwa aturan klarifikasi dan pembatasan keluaran layak diuji lebih lanjut, tetapi kepatuhan format tidak sama dengan ketepatan akar penyebab.
+
+Pada tanggal yang sama, dua penguji eksternal berkode U01 dan U02 dalam dokumentasi P-P01 menyatakan terbantu mengidentifikasi akar penyebab pada masalah pribadi. Kode ini merujuk pada uji prompt, bukan identifikasi responden wawancara sebelumnya. Tidak ada pengukuran perubahan kompetensi, kelompok pembanding, ataupun bukti keberhasilan penggunaan seluruh Learning Path oleh kedua penguji tersebut. Evaluasi ini merupakan bukti awal kelayakan penggunaan.
+
+Sebelum memakai hasil AI, mahasiswa perlu menerapkan pemeriksaan: apakah fakta dapat dirunut, hipotesis dapat dibantah, dan keputusan masih menjadi kewenangan pengguna? Jika bukti bertentangan, revisi analisis, jangan memaksakan simpulan. Hindari memasukkan identitas, nilai, maupun percakapan pribadi. Bantuan AI juga harus sesuai aturan dosen tentang integritas akademik. Untuk persoalan yang membutuhkan penanganan kesejahteraan atau dukungan resmi kampus, chatbot tidak menggantikan pihak yang kompeten.
+
+## 5. Percobaan kecil yang dapat dilakukan hari ini (Action)
+
+Latihan awal berikut dirancang sebagai orientasi 15–30 menit, bukan penyelesaian seluruh siklus PUDAL.
+
+1. **Buka dan pilih kasus (3 menit).** Baca tujuan P-P01 v0.2, lalu tulis satu persoalan akademik dengan bahasa sendiri. Pilih kasus yang dapat diamati, bukan menilai karakter diri atau orang lain.
+2. **Coba dengan bukti (4–7 menit).** Masukkan keluhan, kejadian konkret, upaya, dan hasil tanpa data identitas. Jawab klarifikasi AI hanya dengan informasi yang tersedia.
+3. **Periksa (5–12 menit).** Tandai klaim yang bersumber dari catatan dan dugaan yang belum teruji. Pilih satu hipotesis serta tentukan pengamatan yang bisa membantahnya. Jangan langsung melaksanakan rekomendasi AI.
+4. **Diskusikan (3–8 menit).** Jelaskan ulang analisis kepada rekan dan minta satu kritik. Catat apa yang berubah serta alasannya. Jika ingin melanjutkan, gunakan S-P01 untuk mencatat minimal 20 kendala selama dua minggu, lalu selesaikan Decide, Act, dan Learn.
+
+Gunakan forum proyek atau GitHub Discussions untuk berbagi laporan anonim dan mengundang telaah sejawat. Kritik yang menunjukkan kekurangan data lebih bermanfaat daripada sekadar persetujuan. Keberhasilan latihan bukan banyaknya saran yang diterima, melainkan kualitas pertanyaan dan alasan yang dapat dipertanggungjawabkan.
+
+## 6. Penutup: keputusan harus tetap dapat dijelaskan
+
+AI for Academic Problem Solving menawarkan kesempatan melatih kemandirian melalui proses yang bisa diperiksa. Wawancara menunjukkan kebutuhan bantuan beragam, dan pengujian artefak baru memberikan bukti awal. Dengan TAIDA, pembaca diajak mengenali dilema, memahami target, menilai relevansi pendekatan, mempertimbangkan manfaat secara proporsional, dan melakukan latihan nyata. Dengan PUDAL, pembaca mengubah latihan itu menjadi siklus belajar yang berkelanjutan. Tanggung jawab akademik akhirnya tetap berada pada mahasiswa: mampu menjelaskan apa yang diketahui, apa yang belum diketahui, mengapa tindakan dipilih, dan kapan keputusan harus direvisi.
+
+## Daftar pustaka
+
+Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>
+
+Joksimovic, S., Ifenthaler, D., Marrone, R., De Laat, M., & Siemens, G. (2023). Opportunities of artificial intelligence for supporting complex problem-solving: Findings from a scoping review. *Computers and Education: Artificial Intelligence, 4*, 100138. <https://doi.org/10.1016/j.caeai.2023.100138>
+
+Lin, X., Li, S., Zhu, Y., Ju, H., & Ding, G. (2026). Effects of question-chain prompting on self-regulated learning, metacognition, and achievement in a generative AI environment. *International Journal of Educational Technology in Higher Education, 23*, 57. <https://doi.org/10.1186/s41239-026-00632-7>
+
+Zhou, R., He, X., Fan, Q., Li, Y., Li, Y., Xiao, X., & Fang, J. (2025). Exploring ChatGPT-facilitated scaffolding in undergraduates' mathematical problem solving. *Journal of Computer Assisted Learning, 41*(4), e70077. <https://doi.org/10.1111/jcal.70077>
+
+## Sumber internal proyek (bukan referensi jurnal)
+
+- Tim 11. (2026). K-P01 — *Problem framing dan identifikasi kebutuhan* (06.01.01); S-P01 — *Analisis masalah berbantuan AI* (06.02.01); P-P01 — *Problem Framing and Root Cause Analyst* (06.03.01, v0.2).
+- Tim 11 dan Tim 12. (2026). C-P01 — *Solusi untuk masalah nyata kehidupan akademik* (06.04.01); *Alur Belajar — AI for Academic Problem Solving*.
+- Tim proyek. (2026, 3 Desember). *Catatan wawancara R01–R03: Kewalahan dengan tugas kuliah*, hlm. 1–5. Dokumen internal; identitas tidak dipublikasikan.
+
+## Catatan atribusi AI
+
+Draf individu ini disusun dengan bantuan ChatGPT untuk mengembangkan argumentasi, menata materi TAIDA, dan menelusuri literatur. Metadata dan DOI jurnal diperiksa melalui laman penerbit atau indeks bibliografis. Data wawancara dan hasil pengujian berasal dari dokumentasi kelompok, bukan eksperimen individu baru. Penulis perlu membaca ulang, memeriksa kecocokan klaim dengan sumber, dan mempertanggungjawabkan isi akhir sesuai kebijakan mata kuliah. Tautan artefak menggunakan nama berkas lampiran; sesuaikan jalur bila dipindahkan ke repositori.
+
+## Pemetaan TAIDA
+
+| Tahap | Pesan | Indikator atau bukti |
+|---|---|---|
+| Target | Mampu menjelaskan keputusan secara mandiri. | Laporan PUDAL dan rubrik minimal 3 per kriteria. |
+| Attention | Tugas selesai belum berarti kemampuan meningkat. | Dilema produktivitas versus belajar. |
+| Interest | Keluhan serupa dapat membutuhkan bantuan berbeda. | Wawancara anonim R01–R03. |
+| Desire | AI membantu menguji nalar, bukan menggantikannya. | Mekanisme artefak, jurnal, uji P-P01, batasan. |
+| Action | Mulai latihan dan buka ruang kritik. | Percobaan 15–30 menit dan telaah rekan. |

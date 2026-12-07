@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Pelangi Putri Sanyoto - 18225027
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Saya bertanggung jawab atas artefak P-P01 (06.03.01), Problem Framing and Root Cause Analyst, sebagai penanggung jawab Prompt Tim 11. Saya menyusun dan mengembangkan prompt dari v0.1 menjadi v0.2, menetapkan masukan wajib M1–M3, aturan berhenti ketika data belum cukup, batas klarifikasi, serta kriteria validasi V1–V6. Saya mendokumentasikan hasil uji skenario T1–T3 dan umpan balik dua pengguna eksternal, kemudian melakukan revisi berdasarkan peer review. Kontribusi saya dapat diperiksa melalui [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30) dan [commit revisi 0d212c4](https://github.com/azral1962/kipp-triune-academic-commons/commit/0d212c4). PR mendapat approval pada 6 Desember dan merged pada 7 Desember 2026.
+- **Komunikasi dan kolaborasi:** Review Aqila Zahra Athaya dari Tim 12 pada 6 Desember 2026 menunjukkan bahwa cara menghitung pertanyaan klarifikasi pada kriteria V3 belum konsisten. Masukan tersebut mengubah cara saya mendokumentasikan dan menilai hasil uji: saya menetapkan satuan penghitungan berupa butir bernomor atau bullet, bukan jumlah kalimat tanya, lalu menerapkannya pada kedua versi. Saya juga memperbaiki tanggal uji, deklarasi AI dan dokumentasi pengguna eksternal. Saya menyampaikan tanggapan melalui PR dan meminta review ulang; reviewer kemudian memberikan approval. Pengalaman ini menunjukkan bahwa kolaborasi bukan hanya membagi pekerjaan, tetapi juga memeriksa keputusan dan prosedur satu sama lain.
+- **Integritas AI:** AI generatif membantu penyusunan draf prompt, skenario dan draf penilaian; Claude Sonnet 5.5 digunakan dalam pengujian. Saya memeriksa penilaian dengan membandingkan masukan dan keluaran asli serta mempertahankan bukti kegagalan. Keluaran v0.1 yang menganalisis data tidak lengkap tidak saya anggap sebagai analisis yang layak digunakan. Saya tidak menyembunyikan bahwa T1 v0.2 masih melampaui 350 kata dan label [F]/[A]/[H] belum konsisten. Identitas pengguna dan nama mata kuliah disamarkan. AI juga membantu menyusun draf refleksi ini, sehingga saya perlu memastikan bahwa setiap pernyataan benar-benar mencerminkan pengalaman dan pekerjaan saya sebelum mengumpulkannya.
+- **Pembelajaran:** Dari pengembangan P-P01, saya memahami bahwa prompt yang terlihat lengkap belum tentu menghasilkan keluaran yang dapat dipercaya. Kualitas prompt juga perlu dinilai melalui kriteria yang konsisten, pengujian kasus yang berbeda, dan pemeriksaan manusia. Langkah perbaikan yang saya usulkan adalah menguji kembali T1 setelah memperjelas aturan pelabelan dan memadatkan format analisis, dengan kriteria keberhasilan seluruh klaim analisis berlabel [F]/[A]/[H] dan panjang keluaran maksimal 350 kata. Hasil uji ulang perlu dicatat dengan masukan, model, tanggal dan penilaian V1–V6 agar perubahan dapat diperiksa. Langkah ini merupakan rencana perbaikan, bukan hasil pengujian yang sudah dilakukan.

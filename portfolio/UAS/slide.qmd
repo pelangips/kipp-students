@@ -1,0 +1,216 @@
+---
+title: "Tugas Selesai, Apakah Kita Sudah Belajar?"
+subtitle: "TAIDA untuk membangun kemandirian pemecahan masalah akademik berbantuan AI"
+author: "Pelangi Putri Sanyoto"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-level: 2
+    slide-number: c/t
+    width: 1280
+    height: 720
+    margin: 0.075
+    transition: fade
+    center: false
+    auto-stretch: false
+    default-timing: 60
+    navigation-mode: linear
+    progress: true
+    controls: true
+---
+
+<style>
+.reveal { background: #f8f7f3; color: #182c34; font-family: "Aptos", "Segoe UI", sans-serif; }
+.reveal h2 { color: #182c34; font-size: 1.28em; letter-spacing: -0.035em; line-height: 1.13; margin: .16em 0 .45em; text-transform: none; font-weight: 750; }
+.reveal .kicker { font-size: .46em; color: #136b64; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 .4em; }
+.reveal ul { display: block; font-size: .72em; line-height: 1.35; margin: .35em 0 .25em 1em; }
+.reveal li { margin-bottom: .42em; }
+.reveal li::marker { color: #136b64; }
+.reveal .columns { align-items: center; }
+.reveal .diagram { background: #fff; border: 1px solid #cbd9d5; border-radius: 14px; padding: .45em; margin: .35em 0; text-align: center; }
+.reveal .diagram svg { max-width: 100%; max-height: 355px; height: auto; }
+.reveal .source { font-size: .40em; color: #53656a; line-height: 1.25; margin-top: .6em; }
+.reveal .source a { color: #136b64; }
+.reveal .notes { display: none; }
+</style>
+
+## Tugas selesai, apakah kita sudah belajar?
+
+::: {.kicker}
+01 · ATTENTION + TARGET · T06 AI for Academic Problem Solving · II2100 KIPP
+:::
+
+::: {.diagram}
+```{mermaid}
+flowchart LR
+    A["Kondisi kini<br/>Tugas selesai"] --> B["Kesenjangan<br/>Alasan belum dipahami"] --> C["Target<br/>Keputusan dapat dijelaskan"]
+    classDef neutral fill:#e9eeed,stroke:#607a7c,color:#182c34,stroke-width:2px;
+    classDef warn fill:#fff1d6,stroke:#ad741d,color:#633f11,stroke-width:2px;
+    classDef goal fill:#d5eee8,stroke:#136b64,color:#13483f,stroke-width:2px;
+    class A neutral;
+    class B warn;
+    class C goal;
+```
+:::
+
+- Bedakan penyelesaian tugas dari kemampuan menyelesaikan masalah berikutnya.
+- Susun rumusan masalah dan 2–3 hipotesis yang dapat diuji.
+- Target akhir: laporan PUDAL, matriks keputusan, dan evaluasi.
+
+::: {.source}
+Learning Path T06 · [Bastani et al. (2025), PNAS](https://doi.org/10.1073/pnas.2422633122)
+:::
+
+::: {.notes}
+Bayangkan dua mahasiswa berhasil mengumpulkan tugas yang sama. Yang pertama memahami mengapa pengerjaannya sempat terhambat; yang kedua mengikuti jawaban AI tetapi belum mampu menjelaskan alasannya. Keduanya selesai, tetapi keberhasilan belajarnya belum tentu sama. Penelitian Bastani dan rekan pada 2025, dalam konteks matematika sekolah menengah, menunjukkan bahwa bantuan AI tanpa pengaman bisa meningkatkan kinerja saat latihan, tetapi merugikan kemampuan ketika akses AI dilepas. Hasil tersebut bukan pengukuran langsung mahasiswa kita. Namun, dilema itu relevan untuk menentukan target pembelajaran. Tema 06 mengajak mahasiswa tahun pertama dan kedua menyusun rumusan masalah, dua sampai tiga hipotesis yang bisa diuji, membandingkan minimal tiga alternatif, dan mengevaluasi tindakan melalui laporan PUDAL. Rubrik proyek menargetkan skor minimal tiga pada setiap kriteria. Saya mengusulkan satu pemeriksaan tambahan: apakah mahasiswa mampu menjelaskan alasan keputusannya tanpa membaca jawaban AI?
+:::
+
+## Keluhan serupa, kebutuhan berbeda
+
+::: {.kicker}
+02 · INTEREST
+:::
+
+::: {.columns}
+:::: {.column width="38%"}
+- R01: kesulitan memahami materi.
+- R02: tenggat berdekatan, materi tertinggal.
+- R03: buntu mengerjakan sistem kompleks sekaligus.
+- Tiga wawancara bukan dasar generalisasi.
+::::
+:::: {.column width="62%"}
+::: {.diagram}
+```{mermaid}
+flowchart TD
+    A["Keluhan akademik"] --> B["AI tanpa verifikasi"]
+    B --> C["Solusi cepat<br/>berisiko salah sasaran"]
+    A --> D["Triune Intelligence"]
+    D --> E["Data individu<br/>kritik rekan + AI"]
+    E --> F["Kebutuhan spesifik<br/>hipotesis diperiksa"]
+    classDef neutral fill:#e9eeed,stroke:#607a7c,color:#182c34,stroke-width:2px;
+    classDef warn fill:#fff1d6,stroke:#ad741d,color:#633f11,stroke-width:2px;
+    classDef goal fill:#d5eee8,stroke:#136b64,color:#13483f,stroke-width:2px;
+    class A neutral;
+    class B,C warn;
+    class D,E,F goal;
+```
+:::
+::::
+:::
+
+::: {.source}
+Wawancara anonim, 3 Desember 2026, hlm. 1–5 · [Joksimovic et al. (2023)](https://doi.org/10.1016/j.caeai.2023.100138)
+:::
+
+::: {.notes}
+Catatan wawancara tiga mahasiswa tahun kedua pada 3 Desember 2026 membantu menjelaskan mengapa satu strategi tidak selalu cocok. R01 kesulitan memahami materi, meminta bantuan teman, dan menilai AI membantu bagian laporan. R02 menghadapi tenggat berdekatan serta materi tertinggal, menyelesaikan tugas dengan bantuan teman, tetapi menilai hasilnya kurang maksimal. R03 merasa buntu saat mengerjakan sistem kompleks sekaligus. Ia memecah pekerjaan, meminta analogi dari AI, menguji detail sendiri, dan melaporkan semua tugas selesai tepat waktu. Temuan tersebut berasal dari laporan responden, bukan pengukuran kausal atau pengujian prompt. Jika langsung meminta jadwal kepada AI, kebutuhan konseptual bisa terlewat. Alternatifnya adalah Triune Intelligence: mahasiswa membawa bukti, rekan memberikan perspektif, dan AI membantu menguji pertanyaan. Tinjauan Joksimovic dan rekan pada 2023 juga menekankan dimensi sosial serta metakognitif dalam pemecahan masalah kompleks.
+:::
+
+## Bagi peran berpikir, bukan tanggung jawab
+
+::: {.kicker}
+03 · DESIRE — MEKANISME
+:::
+
+::: {.diagram}
+```{mermaid}
+flowchart LR
+    A["Mahasiswa<br/>Perceive"] --> B["K-P01 + S-P01<br/>Understand"] --> C["P-P01<br/>AI mengkritik"]
+    C --> D["Audit manusia<br/>dan rekan"] --> E["Decide<br/>bandingkan opsi"] --> F["Act<br/>uji tindakan"] --> G["Learn<br/>evaluasi"]
+    classDef human fill:#e9eeed,stroke:#607a7c,color:#182c34,stroke-width:2px;
+    classDef ai fill:#e2e9fa,stroke:#4665a3,color:#233c70,stroke-width:2px;
+    classDef gate fill:#fff1d6,stroke:#ad741d,color:#633f11,stroke-width:2px;
+    classDef goal fill:#d5eee8,stroke:#136b64,color:#13483f,stroke-width:2px;
+    class A,B human;
+    class C ai;
+    class D gate;
+    class E,F,G goal;
+```
+:::
+
+- K-P01 membingkai masalah; S-P01 menguji dugaan dengan data.
+- P-P01 meminta keluhan, bukti, serta upaya dan hasil.
+- Data kurang: klarifikasi maksimal tiga butir, lalu berhenti.
+- C-P01 dan Learning Path memandu siklus PUDAL lengkap.
+
+::: {.source}
+K-P01 (06.01.01) · S-P01 (06.02.01) · P-P01 (06.03.01) · C-P01 (06.04.01)
+:::
+
+::: {.notes}
+TAIDA mengatur perjalanan komunikasi, sedangkan PUDAL mengatur proses penyelesaian masalah. Pada Perceive, mahasiswa membawa keluhan dan data sendiri. Pada Understand, K-P01 membantu membedakan gejala, kendala, serta wilayah kendali; S-P01 menyediakan 5 Whys, Ishikawa, Pareto, dan pengujian hipotesis. P-P01 versi 0.2 memeriksa tiga masukan wajib: keluhan, kejadian konkret, serta upaya dan hasilnya. Jika informasi kurang, AI harus bertanya maksimal tiga butir lalu berhenti. Jika cukup, AI membantu membentuk rumusan masalah dan hipotesis, bukan memutuskan solusi. Mahasiswa bersama rekan mengaudit fakta, asumsi, dan hipotesis. Pada Decide, bandingkan minimal tiga alternatif menggunakan matriks berbobot. Selanjutnya jalankan pilihan pada Act dan bandingkan hasil dengan target pada Learn. C-P01 memberi model penerapan, sementara Learning Path menetapkan latihan dan asesmen. Alur visual ini menyederhanakan proses yang sebenarnya dapat berulang ketika bukti baru muncul.
+:::
+
+## Bukti awal bukan jaminan keberhasilan
+
+::: {.kicker}
+04 · DESIRE — BUKTI DAN ETIKA
+:::
+
+::: {.columns}
+:::: {.column width="40%"}
+- P-P01 v0.2: 2/3 skenario lulus penuh.
+- U01–U02 melaporkan manfaat secara kualitatif.
+- T1: batas kata dan pelabelan belum terpenuhi.
+- Verifikasi bukti, jaga privasi, putuskan sendiri.
+::::
+:::: {.column width="60%"}
+::: {.diagram}
+```{mermaid}
+flowchart TD
+    A["Uji skenario<br/>2 dari 3 lulus"] --> D{"Quality gate<br/>bukti dapat dirunut?"}
+    B["Umpan balik<br/>2 pengguna"] --> D
+    C["Jurnal<br/>dukungan bertahap"] --> D
+    D -->|"Belum"| E["Revisi dan uji ulang"]
+    D -->|"Ya"| F["Pertimbangkan hasil<br/>tanpa generalisasi"]
+    classDef neutral fill:#e9eeed,stroke:#607a7c,color:#182c34,stroke-width:2px;
+    classDef gate fill:#fff1d6,stroke:#ad741d,color:#633f11,stroke-width:2px;
+    classDef goal fill:#d5eee8,stroke:#136b64,color:#13483f,stroke-width:2px;
+    class A,B,C neutral;
+    class D,E gate;
+    class F goal;
+```
+:::
+::::
+:::
+
+::: {.source}
+P-P01, uji 4 Desember 2026 · [Zhou et al. (2025)](https://doi.org/10.1111/jcal.70077) · [Lin et al. (2026)](https://doi.org/10.1186/s41239-026-00632-7)
+:::
+
+::: {.notes}
+Ada tiga jenis bukti yang harus dipisahkan. Pada uji internal 4 Desember, P-P01 versi awal tidak lulus penuh pada tiga skenario; versi 0.2 lulus pada dua skenario. Pada T1, keluaran sekitar 370 kata melampaui batas 350, dan label fakta, asumsi, serta hipotesis belum konsisten. Dua pengguna eksternal, U01 dan U02, melaporkan terbantu mengidentifikasi akar penyebab. Ini umpan balik kualitatif, bukan bukti peningkatan kemampuan. Wawancara sehari sebelumnya juga bukan uji artefak. Secara terpisah, Zhou dan rekan pada 2025 meneliti scaffolding AI dalam pemecahan masalah matematika mahasiswa; Lin dan rekan pada 2026 meneliti rangkaian pertanyaan untuk mendukung regulasi belajar. Keduanya memberi alasan pedagogis untuk bantuan terstruktur, bukan validasi paket T06. Karena itu, cek setiap fakta, uji hipotesis, samarkan identitas, dan pertahankan keputusan pada manusia. Angka ilustrasi C-P01 tidak diperlakukan sebagai data lapangan.
+:::
+
+## Mulai 15 menit, lanjutkan dengan bukti
+
+::: {.kicker}
+05 · ACTION
+:::
+
+::: {.diagram}
+```{mermaid}
+flowchart LR
+    A["BUKA<br/>3 menit"] --> B["COBA<br/>4 menit"] --> C["VERIFIKASI<br/>5 menit"] --> D["UMPAN BALIK<br/>3 menit"]
+    classDef neutral fill:#e9eeed,stroke:#607a7c,color:#182c34,stroke-width:2px;
+    classDef gate fill:#fff1d6,stroke:#ad741d,color:#633f11,stroke-width:2px;
+    classDef goal fill:#d5eee8,stroke:#136b64,color:#13483f,stroke-width:2px;
+    class A,B neutral;
+    class C gate;
+    class D goal;
+```
+:::
+
+- Buka P-P01 v0.2; pilih satu persoalan nyata.
+- Isi tiga masukan anonim, jawab klarifikasi berdasarkan bukti.
+- Audit fakta, asumsi, hipotesis; jelaskan ulang tanpa AI.
+- Undang kritik rekan; lanjutkan pencatatan melalui S-P01.
+
+::: {.source}
+[Prompt P-P01](06-03-01-p-p01%20%284%29.qmd) · [Learning Path T06](06-academic-problem-solving.qmd) · [Paper individu dan daftar pustaka](T06-paper-individu.qmd)
+:::
+
+::: {.notes}
+Mari mulai dengan latihan kecil, bukan menunggu persoalan menjadi semakin rumit. Tiga menit pertama, pilih satu kasus akademik dan buka P-P01. Empat menit berikutnya, isi tiga masukan tanpa nama, NIM, nilai, atau percakapan pribadi. Jika AI bertanya, jawablah berdasarkan informasi yang benar-benar diketahui. Gunakan lima menit untuk mengaudit fakta, asumsi, serta hipotesis. Cari satu bukti yang dapat membantah dugaan, lalu gunakan tiga menit terakhir untuk menjelaskan hasil kepada rekan dan meminta kritik. Pembagian waktu itu adalah rancangan latihan, bukan durasi yang sudah diuji. Bila perlu, lanjutkan hingga tiga puluh menit. Untuk siklus lengkap, S-P01 meminta sedikitnya dua puluh catatan selama dua minggu; tahap keputusan dan evaluasi dilakukan setelah data cukup. Bagikan temuan anonim melalui forum proyek. Tolok ukurnya sederhana: kita dapat menjelaskan keputusan sendiri dan bersedia merevisinya ketika bukti berubah.
+:::

@@ -4,7 +4,41 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:** [P-P01](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd) · [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30).
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+Bahan showcase individual: `T06-paper-individu.qmd` dan `T06-slides-individu.qmd`. Tautan publik bahan showcase perlu ditambahkan setelah kedua berkas ditempatkan di repositori.
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## Kebutuhan pengguna dan TAIDA
+
+| Tahap | Pesan showcase |
+|---|---|
+| Target | Mahasiswa S1 tingkat 1–2 mampu merumuskan masalah dan menyusun 2–3 hipotesis akar penyebab yang dapat diuji. |
+| Attention | Tugas selesai belum tentu berarti mahasiswa memahami masalah atau memperoleh kemampuan baru. |
+| Interest | Wawancara R01–R03 menunjukkan kebutuhan berbeda: pemahaman materi, tenggat berdekatan dan materi tertinggal, serta pemecahan tugas kompleks. |
+| Desire | P-P01 v0.2 membantu mahasiswa mengorganisasi bukti, meminta klarifikasi, dan merumuskan hipotesis tanpa menyerahkan keputusan kepada AI. |
+| Action | Coba prompt menggunakan satu kasus nyata, verifikasi hasilnya, lalu minta kritik dari rekan. |
+
+## Rencana peragaan artefak
+
+1. Buka prompt P-P01 v0.2 dan masukkan keluhan akademik yang belum lengkap.
+2. Perlihatkan perilaku yang diharapkan: AI meminta maksimal tiga butir klarifikasi dan berhenti sebelum menganalisis.
+3. Lengkapi M1 (keluhan), M2 (data konkret), dan M3 (upaya serta hasil); gunakan dokumentasi T1 sebagai contoh keluaran aktual.
+4. Periksa problem statement, 5 Whys, kategori Ishikawa, serta 2–3 hipotesis; cocokkan label [F], [A], dan [H] dengan data sebelum serah-terima ke P-P02.
+
+Peragaan menggunakan contoh anonim. Langkah di atas adalah rencana demonstrasi, bukan klaim bahwa showcase telah dilaksanakan.
+
+## Hasil, perubahan, dampak dan keterbatasan
+
+Pengujian internal menunjukkan perubahan kelulusan penuh dari 0/3 skenario pada v0.1 menjadi 2/3 pada v0.2. Aturan berhenti dan batas klarifikasi membantu membatasi analisis ketika data belum cukup. Dua pengguna eksternal melaporkan bahwa prompt membantu mengidentifikasi akar penyebab. Temuan tersebut merupakan indikasi kegunaan, bukan bukti peningkatan nilai atau kompetensi secara umum. T1 masih melampaui batas panjang dan belum melabeli seluruh klaim secara konsisten.
+
+## Peran Triune Intelligence
+
+- **II — Individual Intelligence:** mahasiswa menyediakan data, memeriksa hipotesis, dan bertanggung jawab atas keputusan.
+- **CI — Collective Intelligence:** rekan memberikan perspektif, kritik dan peer review; contoh nyata adalah review Tim 12 yang memperbaiki konsistensi penilaian V3.
+- **AI — Artificial Intelligence:** chatbot membantu mengajukan klarifikasi dan menyusun analisis awal, bukan menentukan akar penyebab sebagai fakta atau memilih keputusan akademik.
+
+## Pertanyaan, saran dan tindak lanjut
+
+Masukan yang telah terdokumentasi sebelum showcase adalah review Tim 12 tanggal 6 Desember 2026 mengenai konsistensi tanggal, deklarasi AI, penilaian V3 dan dokumentasi uji eksternal. Seluruh masukan tersebut ditanggapi dalam [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30) dan mendapat approval.
+
+Pertanyaan serta saran yang khusus disampaikan saat showcase, jawaban dan tindak lanjutnya belum tersedia dalam dokumentasi yang saya gunakan. Bagian ini perlu dilengkapi berdasarkan kejadian aktual setelah showcase.
