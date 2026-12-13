@@ -2,7 +2,7 @@
 title: "Target–Attention Challenge"
 week: 6
 status: "Siap dinilai"
-self_score: "20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -18,75 +18,58 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Target map
 
-## Konteks performance
+| Person | Relevance | Authority | Current state |
+| :--- | :--- | :--- | :--- |
+| Mahasiswa pengguna refill | Pengguna harian yang mengalami langsung kekosongan unit air | Dapat memvalidasi masalah serta menguji pencatatan sederhana | Problem aware |
+| Petugas pengisi atau teknisi gedung | Menjalankan pengisian galon dan menerima keluhan pengguna | Dapat melaksanakan pengisian dan pencatatan lapangan | Problem aware, belum melihat pola jam |
+| Kepala unit sarana prasarana | Bertanggung jawab atas tata kelola fasilitas air minum | Berwenang menyetujui perubahan jadwal atau pencatatan | Unaware/Netral |
+| Pengelola gedung kuliah | Menjaga kebersihan dan operasional harian gedung | Diperlukan apabila pencatatan diterapkan permanen | Belum dilibatkan |
 
-**Tanggal dan setting:** 10/10/2026, di area Kantin Utama kampus pada pukul 12.20 WIB (jam sibuk).
+Saya memilih **mahasiswa pengguna refill** sebagai target pertama karena ia memiliki pengalaman langsung (*direct experience*) dan bisa membantu memvalidasi apakah kekosongan air juga dialami pengguna lain. Saya belum langsung menemui kepala unit sarana prasarana karena data awal saya baru sembilan kali pengecekan dan belum memadai untuk meminta keputusan kebijakan. Sebagai sesama pengguna refill, relasi awal sudah terbangun sehingga percakapan dapat dimulai dari pengalaman sehari-hari yang sama.
 
-**Persons dan relationship:** Pel (saya, sebagai mahasiswa/pengamat) berinteraksi dengan Ibu Kasir Tenant Kantin (sebagai Pelaksana/Operator).
+## Attention pitch
 
-**Objective dan initial state:** 
-- **Objective:** Menguji efektivitas *opportunity pitch* (pitch peluang) kepada pelaksana kantin untuk menarik perhatiannya dan membuka ruang diskusi tentang ide *pre-order* tanpa membuatnya tersinggung atau defensif.
-- **Initial state:** Ibu Kasir sedang berada dalam kondisi sibuk melayani antrean, raut wajah lelah, dan berpotensi reaktif/defensif jika didekati dengan teguran terkait kecepatan layanan (*Awareness* terhadap lelah, tapi belum ada *Interest* pada solusi).
+Data pengecekan saya pada satu unit refill di gedung kuliah selama 3 hari dengan 3 waktu pengamatan per hari:
 
-## Evidence
+| Jam | Hari 1 | Hari 2 | Hari 3 |
+| :--- | :--- | :--- | :--- |
+| 10.00 | Ada air | Ada air | Kosong |
+| 12.00 | Kosong | Kosong | Kosong |
+| 14.00 | Ada air | Kosong | Ada air |
 
-::: {.evidence-block}
-**Transkrip Percakapan Pitch (90 Detik):**
+> "Dari 9 kali pengecekan selama 3 hari di gedung kuliah, unit refill kosong 5 kali, dan 3 di antaranya terjadi pukul 12.00. Saya belum menyimpulkan bahwa pasokan air kurang. Bolehkah kita periksa bersama apakah kendala utamanya ada pada jadwal pengisian atau unit yang bermasalah?"
 
-> **Pel:** "Permisi Ibu, maaf mengganggu, boleh minta waktunya sebentar saja sambil ibu rehat sebentar?" *(Meminta izin)*
-> **Ibu Kasir:** *(Mengelap keringat)* "Iya Neng, ada apa? Mau pesan lagi?"
-> **Pel:** "Bukan Bu. Saya melihat pesanan yang membludak di jam 12 ini bikin Ibu di kasir sangat kewalahan nyatetnya *(Keadaan Sekarang)*. Sebenarnya ada kemungkinan kita bisa mempercepat layanan Ibu pakai sistem *pre-order* WhatsApp sebelum jam sibuk *(Kemungkinan)*. Kira-kira peluang ini layak kita coba obrolin nggak, Bu? *(Periksa)*"
-> **Ibu Kasir:** *(Menghela napas, tersenyum kecil)* "Aduh, beneran deh Neng, jam segini tuh pusing banget Ibu nyatetnya sering kelewat. Emang sistem WhatsApp-nya kayak gimana, Neng? Ribet nggak buat ibu-ibu?" 
-> **Pel:** "Nggak ribet kok Bu, nanti saya bantu *set-up* otomatisnya. Nanti sore pas agak sepi saya ke sini lagi ya buat tunjukin caranya."
-> **Ibu Kasir:** "Boleh deh Neng, jam 3-an aja ke sini lagi."
-:::
+Evidence yang digunakan adalah catatan 9 pengecekan di atas serta pengalaman dua rekan yang pernah kehabisan air. Saya menyebutkan ukuran sampel dan fakta bahwa pengamatan baru dilakukan pada satu unit agar tidak menggeneralisasi kondisi seluruh kampus. Pitch ini sengaja memisahkan *evidence* (5 dari 9 pengecekan kosong) dari *inference* mengenai penyebabnya, yang saya tawarkan untuk dicek bersama.
 
-## Analisis komunikasi
+## Response dan state assessment
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Saya memposisikan diri sebagai mitra diskusi yang suportif dan empatik, bukan sebagai pelanggan yang protes atau mahasiswa yang menggurui. |
-| Objective & state | Berhasil menggeser *state* Ibu Kasir dari kelelahan fisik (*defensif*) menjadi merasa tervalidasi dan muncul rasa penasaran (*interest*). |
-| Repertoire & language | Menggunakan formula pitch versi peluang secara utuh. Kalimat disesuaikan dengan bahasa yang membumi agar tidak terkesan menekan. |
-| Response & adaptation | Saat melihat Ibu Kasir mengelap keringat, saya melembutkan nada suara. Ketika beliau merespons dengan keraguan ("Ribet nggak?"), saya beradaptasi dengan membatalkan niat demo saat itu juga dan menjadwalkan ulang di jam senggang (15.00). |
-| Agreement/action | Tercapai kesepakatan (*agreement*) untuk berdiskusi lebih lanjut mengenai sistem WA pada pukul 15.00. |
-| Relationship outcome | Terbangun pondasi relasi dan rasa percaya (*rapport*) yang positif karena lawan bicara merasa dipahami beban kerjanya. |
+Dalam simulasi pitch selama 90 detik, rekan merespons, "Iya sih, aku juga sering kehabisan air pas siang, kemarin di lantai satu juga gitu, tapi biasanya pindah ke gedung sebelah masih ada, jadi menurutku belum parah." Respons tersebut menunjukkan target mengakui adanya isu, namun meragukan tingkat urgensinya karena masih tersedia unit alternatif. *State* target bergeser dari **problem aware** menjadi **attention dengan reservation**, belum mencapai *Interest*.
 
-## Penggunaan AI
+Saya kemudian mengadaptasi pertanyaan:
 
-Saya menggunakan AI (Gemini) secara mendalam dalam proses kreatif analisis karakter dan penyusunan draf *pitch*. Saya me- *prompt* AI untuk menghasilkan 3 variasi pendekatan: (1) Versi Menakut-nakuti (Fokus kerugian uang), (2) Versi Teknis (Fokus kecanggihan bot), dan (3) Versi Peluang Empati (Fokus meringankan beban fisik kasir). 
+> "Betul juga, mungkin memang tergantung lokasinya. Boleh sebutkan dua titik refill lain yang sering kamu pakai, supaya saya bisa membandingkan catatannya dulu sebelum menyimpulkan kekosongannya merata?"
 
-Berdasarkan analisis *boundary* dan karakter target di lapangan, saya menyimpulkan bahwa opsi 1 akan memicu sikap defensif, dan opsi 2 akan membuatnya merasa terintimidasi oleh teknologi. Oleh karena itu, saya menyeleksi dan mengadaptasi draf ke-3 (Versi Peluang Empati), lalu merampingkan bahasanya menjadi 30 kata agar natural diucapkan di dunia nyata.
+Rekan bersedia menyebutkan dua titik pembanding dan sepakat bahwa saya akan mengecek ketiga titik tersebut pada jam yang sama. *Objective* percakapan pun berubah, dari sekadar meyakinkan bahwa masalahnya besar menjadi menyepakati pengumpulan data pembanding yang lebih objektif.
 
-## Feedback dan tindak lanjut
+## Evidence dan refleksi
 
-**Feedback yang diterima:** Respons verbal Ibu Kasir ("beneran deh Neng, jam segini tuh pusing banget") membuktikan bahwa observasi saya valid dan *pitch* tersebut sukses menghindari *trigger* sikap defensif dari pekerja lapangan.
-
-**Adaptation/replay:** Mengadaptasi pendekatan dengan tidak langsung memaksakan penjelasan teknis (demo WA) saat itu juga, melainkan mundur dan meminta waktu di sore hari (jam 3) ketika beban kognitif pelaksana sudah turun.
-
-**Next practice:** Saya akan melatih *active listening* dan sensitivitas waktu (*timing*). Saya akan menahan diri dari dorongan untuk menjelaskan solusi panjang lebar, dan fokus mendengarkan jawaban sasaran setelah melempar *permission question*.
+- Target map versi sebelum dan sesudah percakapan, mencakup pergeseran *state* target dari *problem aware* menjadi *attention dengan reservation*.
+- Rekaman role-play 90 detik beserta catatan observer mengenai respons target, termasuk umpan balik rekan menggunakan kalimat berbasis bukti.
+- Agreement berupa kesediaan rekan menyebutkan dua titik pembanding, sementara saya hanya mengecek unit refill yang terbuka untuk umum tanpa mengumpulkan data pribadi siapa pun.
+- AI dimanfaatkan untuk membantu menyusun dan mengevaluasi draf pitch serta menghitung jumlah katanya. Seluruh angka pengamatan dan respons rekan berasal dari pengecekan dan simulasi saya sendiri.
+- **Refleksi.** Angka spesifik ("5 dari 9 pengecekan") terbukti lebih efektif membangun *attention* dibandingkan pembuka umum, tetapi tanpa titik pembanding, angka tersebut mudah dianggap belum representatif.
+- **Next practice.** Menyampaikan relevansi dalam 30 detik tanpa menghilangkan batasan data, serta membuka pitch kepada pelaksana dengan pertanyaan seputar kendala lapangan sebelum memaparkan pola data.
 
 ## Self-assessment
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Tepat menempatkan diri sebagai pendukung/mitra yang peduli beban pelaksana. |
-| Objective & State | 4 | Sukses merubah *state* lelah menjadi rasa ingin tahu (*interest*). |
-| Repertoire, Language & AI | 4 | AI digunakan intensif untuk *brainstorming* 3 opsi *pitch*, rasionalisasi *boundary* terbukti kuat. |
-| Response & Adaptation | 4 | Adaptif menghentikan interupsi di jam sibuk dan menjadwalkan ulang saat senggang. |
-| Agreement, Action & Relationship | 4 | Mengamankan janji temu lanjutan tanpa memicu penolakan defensif. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Target dipilih berdasarkan *relevance*, *authority*, dan kedekatan relasi, disertai alasan belum menemui pengambil keputusan |
+| Objective & State | 3 | *State* target dinilai sebelum dan sesudah pitch lalu diperbarui |
+| Repertoire, Language & AI | 3 | Pitch ringkas 39 kata, *evidence* dan *inference* dipisahkan, keterbatasan sampel dinyatakan |
+| Response & Adaptation | 4 | Keraguan target mengubah *objective* dari meyakinkan menjadi validasi data pembanding |
+| Agreement, Action & Relationship | 3 | Disepakati pengecekan pembanding pada dua titik lain tanpa paksaan dan tanpa data pribadi |
 
-**Total:** 20 / 20
-
-::: {.assessor-only}
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total: 17/20.**

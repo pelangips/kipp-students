@@ -2,8 +2,8 @@
 title: "Problem–Solution Interest Pitch"
 week: 7
 status: "Siap dinilai"
-self_score: "20"
-assessor_score: "—"
+self_score: "17/20"
+assessor_score: "Belum dinilai"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
@@ -18,73 +18,51 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Attention evidence dan solution hypothesis
 
-## Konteks performance
+Pada Minggu 6, saya mencatat 9 kali pengecekan selama 3 hari pada satu unit refill di gedung kuliah. Hasilnya, unit kosong 5 kali, dan pada pukul 12.00 selalu kosong di ketiga hari tersebut. Target saya, yakni mahasiswa pengguna refill, mengakui sering kehabisan air pada siang hari, tetapi meragukan skala masalahnya karena masih ada unit di gedung sebelah, sehingga *state* akhirnya adalah *attention dengan reservation*. Oleh karena itu, inti masalah yang saya bawa pada pitch ini bukanlah "air kurang", melainkan pengguna tidak mengetahui unit mana yang terisi sebelum berjalan ke lokasi.
 
-**Tanggal dan setting:** 10/10/2026, wawancara tindak lanjut (*follow-up*) pada sore hari pukul 15.00 WIB di area Kantin Utama Kampus.
+**Solution hypothesis.** Stiker QR pada unit refill yang mengarah ke formulir satu pertanyaan (Ada air atau Kosong), dilengkapi pencatatan waktu laporan otomatis dan rekap jam kosong harian, dapat mengurangi ketidakpastian status unit tanpa mengharuskan pengguna mengunduh aplikasi.
 
-**Persons dan relationship:** Pel (saya) kembali menemui Ibu Kasir Kantin untuk memaparkan solusi teknis yang telah dijanjikan sebelumnya.
+| Problem | Mechanism | Expected benefit | Value bagi target |
+| :--- | :--- | :--- | :--- |
+| Pengguna tidak tahu unit berisi atau kosong sebelum berjalan ke sana | Melapor Ada air atau Kosong lewat pemindaian QR dengan waktu tercatat otomatis | Pengguna dapat melihat laporan terakhir sebelum menuju unit | Mahasiswa tidak membuang waktu jeda kuliah berjalan ke unit yang kosong |
+| Petugas hanya mengetahui kondisi unit dari keluhan lisan | Rekap jam kosong per hari dirangkum dalam satu tabel | Pola jam kosong yang berulang terlihat jelas | Petugas bisa menggeser jadwal pengisian sebelum pukul 12.00 tanpa mengecek seluruh unit |
 
-**Objective dan initial state:** 
-- **Objective:** Menggeser kondisi *Attention* (rasa ingin tahu awal Ibu Kasir) menuju *Interest* (ketertarikan serius pada solusi) dengan cara menghindari *feature dumping* dan mendemonstrasikan mekanisme pemesanan WhatsApp yang relevan dengan beban kerjanya.
-- **Initial state:** Ibu Kasir sedang beristirahat (*Attention state* tercapai dari sesi sebelumnya), memiliki sedikit keraguan teknis ("Ribet nggak buat ibu-ibu?"), dan butuh bukti konkret tanpa merasa dipaksa menguasai teknologi baru.
+Dari empat fitur awal, saya mempertahankan dua fitur inti (QR dengan formulir satu pertanyaan dan rekap jam kosong). Saya memangkas fitur notifikasi WhatsApp ke petugas karena petugas belum diwawancarai dan notifikasi berisiko menumpuk pada jam sibuk. Saya juga memangkas peta seluruh titik refill kampus karena data pengamatan baru mencakup satu unit. Solusi ini tidak mengisi ulang air secara fisik, melainkan sekadar membuat status ketersediaan terlihat, dan hanya efektif jika cukup banyak pengguna yang melapor.
 
-## Evidence
+## Pitch dan demonstration
 
-::: {.evidence-block}
-**Transkrip Percakapan Pitch Minat 60 Detik (Termasuk Manajemen Otoritas & Trade-off):**
+> "Waktu kita bahas soal refill kemarin, kamu bilang sering kehabisan air siang-siang. Dari 9 pengecekan saya, unit kosong 5 kali, 3 di antaranya jam 12.00. Gimana kalau kita coba stiker QR di unit refill? Kamu tinggal pindai, pilih Ada air atau Kosong, beres. Jam laporan tercatat otomatis dan status terakhir muncul di satu halaman tanpa instal aplikasi. Jadi kamu nggak buang waktu jeda kuliah jalan ke unit kosong, dan petugas bisa lihat pola jam kosong tanpa cek semua unit. Batasnya, ini cuma efektif kalau cukup banyak yang lapor. Mau coba melapor tiga hari di satu unit?"
 
-> **Pel:** "Sore Bu, sesuai janji tadi siang ya. Kemarin Ibu bilang kan pusing banget kalau jam 12 harus nyatet pesanan manual dan ngurus kembalian." *(Menghubungkan masalah)*
-> **Ibu Kasir:** "Iya Neng, capeknya itu lho."
-> **Pel:** "Nah, buat ngurangin itu, kita pakai sistem *Pre-Order* via WhatsApp aja. Cara kerjanya gini Bu *(menunjukkan HP)*: Nanti anak-anak WA pesanan dari kelas. Bot WA otomatis bikin daftarnya jadi satu, Ibu nggak usah ngetik ulang. Terus bayarnya wajib pakai QRIS biar Ibu nggak repot nyari receh. Tapi kekurangannya satu Bu, HP Ibu kuotanya harus nyala." *(Mekanisme, Nilai Riil, Batas Teknis)*
-> **Ibu Kasir:** "Oh, cuma butuh kuota ya? Daftarnya langsung muncul di WA ibu? Tapi Neng, Ibu takut Kepala Kantin marah kalau tiba-tiba Ibu ngubah cara kerja. Gimana tuh?" *(Hidden concern & Authority Barrier)*
-> **Pel:** "Ibu nggak perlu khawatir. Gimana kalau kita jadikan ini uji coba (*pilot test*) terbatas untuk 5 pesanan saja dulu? Sekalian nanti sore saya yang akan menghadap Kepala Kantin untuk meminta izin resmi atas nama mahasiswa *(Authority Management)*. Kalau beliau keberatan, kita bisa geser uji cobanya di luar jam sibuk atau turunkan jadi 2 pesanan saja *(Trade-off Alternative)*. Setuju Bu?" 
-> **Ibu Kasir:** "Oh kalau Neng yang berani minta izin ke Bapak sih Ibu tenang. Boleh deh dicoba."
-:::
+Pitch tersebut terdiri dari 97 kata dan mengikuti lima tahapan: mengaitkan kembali dengan masalah, memperkenalkan solusi, memaparkan mekanisme, menjelaskan manfaat dan nilai, serta mengundang tanggapan sembari menyebutkan batas solusi. Setelah pitch, saya mendemonstrasikan prototipe formulir di ponsel selama 90 detik. Rekan memindai QR, memilih Kosong, lalu melihat datanya langsung masuk ke tabel rekap. Ia berkomentar, "Boleh sih dicoba, tapi kalau yang lapor cuma satu dua orang, aku bisa aja jalan ke unit yang katanya ada air padahal aslinya sudah kosong lagi."
 
-## Analisis komunikasi
+## Hidden concern dan adaptation
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Mempertahankan karakter sebagai mitra (*Problem Solver* praktis) tanpa memosisikan diri sebagai orang IT yang terlalu teknis (*feature dumper*). |
-| Objective & state | Berhasil menumbuhkan *Interest* (minat) yang ditandai dengan pertanyaan verifikasi teknis dan teratasinya rasa takut terhadap atasan. |
-| Repertoire & language | Menghilangkan kata-kata rumit dan fokus murni pada *benefit* operasional di depan mata (daftar jadi satu di WA). |
-| Response & adaptation | Saat muncul keraguan tersembunyi (*authority barrier*) soal kemarahan Kepala Kantin, saya beradaptasi dengan menawarkan perlindungan otoritas (saya yang akan meminta izin) serta memberikan alternatif negosiasi *trade-off* waktu dan jumlah jika ditolak. |
-| Agreement/action | Ibu Kasir sepakat untuk menjalankan *pilot test* keesokan harinya dengan batas risiko yang jelas dan perlindungan birokrasi. |
-| Relationship outcome | Terbangun relasi kepercayaan operasional yang baik. Ibu Kasir merasa aman karena tanggung jawab perizinan tidak dibebankan kepadanya. |
+Awalnya saya menduga *concern* utama rekan adalah rasa repot saat harus memindai QR. Namun, ketika observer bertanya, "Bagian mana yang membuat kamu ragu?", rekan menjawab, "Bukan soal pindai QR-nya. Aku ragu laporannya sudah basi. Kalau nggak tahu laporan itu jam berapa, aku nggak berani percaya." Ternyata *concern* sebenarnya terletak pada keandalan waktu laporan, bukan kerepotan memindai. Saya pun tidak mempertahankan desain awal prototipe.
 
-## Penggunaan AI
+Saya melakukan dua penyesuaian. Pertama, tampilan rekap kini mencantumkan jam laporan terakhir, dan laporan yang usianya lebih dari 30 menit otomatis diberi label "mungkin sudah berubah". Kedua, saya mengubah klaim janji dari "memberi kepastian" menjadi "memberi petunjuk terakhir yang dapat dipercaya", sekaligus menawarkan pengecekan silang langsung oleh saya pada pukul 10.00, 12.00, dan 14.00.
 
-Tidak menggunakan AI. Pemotongan fitur dari ide awal manajemen stok menjadi solusi bot WA sederhana, serta penyusunan strategi manajemen otoritas (menghadapi Kepala Kantin) murni hasil analisis mandiri. Transkrip *pitch* didokumentasikan dari hasil simulasi nyata di lapangan.
+Rekan menunjukkan sinyal *Interest* dengan meminta melihat pembaruan tampilan formulir dan bersedia ikut melapor selama tiga hari di satu unit. Ia belum menyetujui perluasan pilot, sehingga *state*-nya bergeser dari *attention dengan reservation* menjadi *Interest* awal.
 
-## Feedback dan tindak lanjut
+## Evidence, AI, dan feedback
 
-**Feedback yang diterima:** Respons Ibu Kasir ("Oh kalau Neng yang berani minta izin ke Bapak sih Ibu tenang") menunjukkan penerimaan yang sangat kuat setelah *barrier* otoritasnya berhasil dikelola dan diambil alih oleh saya.
-
-**Adaptation/replay:** Mengadaptasi tawaran *trial* menjadi sangat fleksibel (*trade-off* ke 2 pesanan atau di luar jam sibuk) sebagai jaring pengaman (*safety net*) jika Kepala Kantin keberatan.
-
-**Next practice:** Saya akan mempraktikkan keterampilan melakukan pemetaan rantai komando (*Authority Map*) lebih awal, agar selalu siap dengan argumen *trade-off* saat pelaksana lapangan merasa ragu dengan bos mereka.
+- Rekaman demonstrasi 90 detik serta tangkapan layar prototipe formulir dan tabel rekap sebelum dan sesudah penambahan penanda waktu.
+- Matriks penyederhanaan fitur yang memuat empat ide awal, dua dipertahankan dan dua dipangkas beserta alasannya.
+- Catatan observer atas pertanyaan "Bagian mana yang membuat kamu ragu?" yang mengungkap *hidden concern* terkait keandalan laporan.
+- AI digunakan untuk membantu menyusun draf matriks fitur, mengecek kejelasan mekanisme agar bebas jargon, dan menghitung jumlah kata pitch. Seluruh data pengecekan berasal dari pengamatan mandiri, dan AI tidak menentukan respons rekan maupun kebijakan pengelolaan unit refill.
+- **Umpan balik rekan.** "Pas kamu sebut 5 dari 9 pengecekan, aku langsung keingat kejadian kehabisan air minggu lalu, jadi aku mau dengerin lanjutannya." Rekan juga menambahkan, "Waktu kamu bilang solusinya cuma berguna kalau banyak yang lapor, aku justru lebih percaya karena kamu nggak menjanjikan semuanya langsung beres."
+- **Refleksi.** Menyampaikan keterbatasan solusi sejak awal justru membangun kredibilitas, meski saya baru menemukan *concern* utama setelah menggali lewat pertanyaan, bukan dari tanggapan pertama target.
+- **Next practice.** Menyebutkan batasan solusi dan menanyakan hal yang masih diragukan target sebelum sesi demo dimulai, bukan menunggu sampai target menemukannya sendiri.
 
 ## Self-assessment
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Menahan ego teknis dan sepenuhnya melayani kemudahan operasional target. |
-| Objective & State | 4 | Terdapat bukti perpindahan *state* dari perhatian (*Attention*) menuju minat serius (*Interest*). |
-| Repertoire, Language & AI | 4 | Mengajukan alternatif *trade-off* yang solid jika syarat awal ditolak (manajemen otoritas yang matang). |
-| Response & Adaptation | 4 | Merespons ketakutan terselubung terkait bos/atasan (*Authority*) secara tangkas dan suportif. |
-| Agreement, Action & Relationship | 4 | Kesepakatan tercapai dengan mitigasi penuh terhadap ketakutan target. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 3 | Pitch ditujukan pada target yang sama dengan Minggu 6 dan menjawab *reservation*-nya mengenai unit alternatif |
+| Objective & State | 3 | *State* target dievaluasi sebelum dan sesudah pitch, bergeser dari *attention dengan reservation* menjadi *Interest* awal |
+| Repertoire, Language & AI | 4 | Mekanisme dipaparkan dalam dua langkah tanpa jargon, batas solusi disampaikan di awal, dan empat fitur diringkas menjadi dua |
+| Response & Adaptation | 4 | *Concern* keandalan laporan mendorong penambahan penanda waktu dan penyesuaian janji menjadi petunjuk terakhir |
+| Agreement, Action & Relationship | 3 | Rekan bersedia melapor selama tiga hari di satu unit tanpa paksaan dan tanpa data pribadi, meski belum menyetujui pilot lebih luas |
 
-**Total:** 20 / 20
-
-::: {.assessor-only}
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total: 17/20, Kompeten.**

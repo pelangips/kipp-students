@@ -2,8 +2,8 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "20"
-assessor_score: "—"
+self_score: "18/20"
+assessor_score: "Belum dinilai"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
@@ -18,77 +18,52 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Desire–action gap
 
-## Konteks performance
+Pada Minggu 9, target menyatakan ingin mengetahui unit terdekat yang masih terisi air dan bersedia mengikuti uji coba, tetapi belum ada langkah nyata yang berjalan. Diskusi penemuan pada 4 November 2026 mengidentifikasi empat *barrier* berikut:
 
-**Tanggal dan setting:** 31 Oktober 2026, Evaluasi dan negosiasi *action plan* di Kantin Utama Kampus.
+| Barrier | Person dengan authority | Respons |
+| :--- | :--- | :--- |
+| Izin penempelan stiker QR pada unit refill | Pengelola gedung atau kepala sarana prasarana | Wajib memberikan persetujuan sebelum stiker QR dipasang |
+| Kesediaan melapor selama masa pilot | Target (rekan sekelas) | Berhak menentukan sendiri frekuensi pelaporannya |
+| Pengecekan tiga titik pada pukul 10.00, 12.00, dan 14.00 | Saya | Dapat dilaksanakan di sela jadwal perkuliahan |
+| Waktu petugas untuk membaca rekap harian | Petugas pengisi atau teknisi gedung | Belum dilibatkan sehingga berada di luar *scope* pilot awal |
 
-**Persons dan relationship:** Pel (saya, pengembang inisiatif) dan Ibu Kasir (pelaksana kantin). Relasi berada pada fase penyusunan kesepakatan akhir (*Agreement*) menuju tindakan (*Action*).
+Awalnya saya keliru mengira rekan saya bisa "menyetujui" pemasangan stiker, padahal posisinya adalah pengguna, bukan pengelola fasilitas. Karena *authority* pemasangan ada pada pengelola gedung, penempelan stiker ditunda dan pilot dijalankan menggunakan tautan/gambar QR yang dibagikan lewat pesan.
 
-**Objective dan initial state:** 
-- **Objective:** Menjembatani kesenjangan antara keinginan (*Desire*) Ibu Kasir yang sudah tertarik dengan sistem WA Bot menuju komitmen tindakan nyata (*Action*) dengan menyepakati SOP uji coba.
-- **Initial state:** Ibu Kasir sudah setuju secara prinsip, tetapi saat diajak menentukan tanggal pelaksanaan, ia ragu karena terbentur *barrier* operasional (takut kehabisan bahan) dan otoritas pemilik kantin.
+## Options dan trade-off
 
-## Evidence
+1. **Pilot 3 hari pada 1 unit utama dan 2 titik pembanding dengan QR via pesan.** *Evidence* terbatas, namun risiko dan bebannya rendah serta tidak memerlukan izin pemasangan fisik.
+2. **Pilot 2 minggu dengan pemasangan stiker di 3 unit.** *Evidence* lebih komprehensif, tetapi membutuhkan izin resmi pengelola gedung dan partisipasi pelapor yang lebih banyak.
+3. **Pengecekan manual tanpa QR.** Lebih cepat dilakukan, tetapi tidak menguji mekanisme pelaporan pengguna.
 
-::: {.evidence-block}
-**Transkrip Negosiasi Jembatan Desire-Action:**
+Target memilih opsi 1 dengan dua syarat: formulir tidak mencatat nama, NIM, maupun email, dan ia bebas berhenti kapan saja.
 
-> **Pel:** "Bu, karena Ibu udah oke soal risikonya, gimana kalau kita langsung jalankan sistemnya Senin besok untuk semua menu kantin?" *(Proposing Action)*
-> **Ibu Kasir:** "Waduh Neng, kalau semua menu jangan dulu deh. Ibu nggak berani. Soalnya yang nentuin belanja stok harian itu Bapak (Pemilik Kantin). Kalau di WA pada pesen Ikan Bakar terus ternyata di dapur ikannya habis, Ibu yang diomelin mahasiswa sama dimarahin Bapak." *(Barrier & Authority Map terungkap)*
-> **Pel:** "Oh, masuk akal banget Bu. Saya paham Ibu nggak mau ambil risiko dimarahin gara-gara stok dadakan. *(Validasi Kepentingan)* Kalau gitu, gimana kalau kita batasi aja? Kita pilih 3 menu yang stoknya selalu banyak tiap hari, misalnya Nasi Ayam, Telur, sama Nasi Goreng. Terus bot-nya saya set cuma bisa terima maksimal 15 pesanan aja. Biar aman. Setuju?" *(Trade-off & Option)*
-> **Ibu Kasir:** "Nah, kalau cuma ayam sama telur sih aman, pasti ada terus stoknya. Kuota 15 porsi juga Ibu masih bisa kepegang."
-> **Pel:** "Oke, deal ya Bu! Berarti tugas saya besok nyetel bot WA-nya buat 3 menu itu sama nyari 15 anak kelas buat *testing*. Tugas Ibu besok Senin pagi tinggal sediain papan tulis kecil aja buat nyalin *order*-an di deket etalase. Senin jam 10 pagi saya ke sini buat cek ya Bu." *(Explicit Agreement, Owner, & Deadline)*
-> **Ibu Kasir:** "Sip Neng, diatur aja."
+## Agreement eksplisit
 
-**Bukti Tindakan (Action Review 2 November 2026 beserta Artefak Eksternal Terverifikasi):**
-- **[Tautan Artefak 1 - Log Sistem Bot WA]:** _[Tautan eksternal ke log GitHub/Drive disisipkan di sini]_ (Mendemonstrasikan baris log eksekusi bot yang berhasil memblokir pesanan ke-16 dengan pesan otomatis: "Maaf, kuota menu habis").
-- **[Tautan Artefak 2 - Foto Lapangan]:** _[Tautan foto JPG disisipkan di sini]_ (Foto papan tulis fisik / *whiteboard* kecil di dapur kantin yang digunakan Ibu Kasir untuk menyalin rekap pesanan WA, memvalidasi implementasi *Action* secara fisik).
-:::
+> **Scope.** Satu unit refill di gedung kuliah dan dua titik pembanding, berlangsung Selasa 10 sampai Kamis 12 November 2026, pada pukul 10.00, 12.00, dan 14.00.  
+> **Owner.** Saya menyiapkan formulir, QR, dan tabel rekap serta mengecek ketiga titik refill. Rekan saya mengirimkan satu laporan uji coba dan melaporkan status unit utama setiap kali menggunakannya.  
+> **Deadline.** Formulir dan QR siap Sabtu 7 November pukul 20.00, uji coba rekan Minggu 8 November pukul 12.00, dan sesi review Jumat 13 November pukul 16.00.  
+> **Evidence.** 27 catatan pengecekan lapangan dari saya, laporan masuk dari rekan, serta catatan "tidak memakai unit" pada hari ketika ia tidak menggunakan unit tersebut.  
+> **Stop rule.** Pilot dihentikan seketika jika rekan mengirim pesan "berhenti", jika ditemukan nama, NIM, atau email yang terekam di formulir, atau jika pengelola gedung meminta pengujian dihentikan.  
+> **Review.** Jumat 13 November 2026 pukul 16.00, menggunakan ambang keberhasilan yang telah disepakati pada Minggu 9 (laporan cocok dengan pengecekan langsung minimal 7 dari 9 kali).
 
-## Analisis komunikasi
+## Action evidence dan adaptation
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Saya tidak memaksakan posisi sebagai 'pengembang yang menuntut kesempurnaan produk', melainkan sebagai negosiator yang peka terhadap rantai komando (Bapak Pemilik Kantin). |
-| Objective & state | Kesenjangan (*gap*) antara sekadar mau (*Desire*) menuju benar-benar berani bertindak (*Action*) sukses dijembatani melalui kompromi risiko. |
-| Repertoire & language | Beralih dari penggunaan bahasa bujukan ke bahasa manajerial proyek yang lugas: memecah belah tugas (tugas saya A, tugas ibu B, tenggat waktu C). |
-| Response & adaptation | Saat Ibu Kasir mengungkap *authority barrier* (takut pada Pemilik Kantin dan stok habis), saya segera mengadaptasi target proyek (*trade-off* ke 3 menu, kuota 15). |
-| Agreement/action | Tercapai rumusan *Who, What, When* yang eksplisit dan dipatuhi oleh kedua belah pihak, diverifikasi dengan bukti fisik artefak log dan foto. |
-| Relationship outcome | Ibu Kasir merasa aman bermitra dengan saya karena saya tidak mendorongnya mengambil keputusan yang membahayakan otoritas pekerjaannya. |
+Saat uji coba formulir, rekan saya mengirimkan satu laporan dan memberi masukan bahwa pilihan *Kosong* membingungkan ketika air sebenarnya ada tetapi kerannya macet. Saya pun menambahkan opsi *Rusak* pada formulir agar laporan dapat membedakan antara unit yang airnya habis dan unit yang mengalami gangguan teknis. Penyesuaian ini selaras dengan pertanyaan awal pada Minggu 6 mengenai apakah kendalanya terletak pada jadwal pengisian atau kerusakan unit.
 
-## Penggunaan AI
+Bukti *action* yang saya simpan meliputi tangkapan layar formulir sebelum dan sesudah penambahan opsi *Rusak*, tangkapan layar pengaturan formulir yang menonaktifkan pengumpulan nama, NIM, dan email, serta tabel status yang sudah memuat kolom jam laporan. *Checkpoint* pada 5 November juga menemukan bahwa tabel versi awal belum menampilkan jam laporan, sehingga langsung diperbaiki sebelum tenggat waktu.
 
-Tidak menggunakan AI untuk proses pembentukan gagasan. Percakapan, rumusan *trade-off* (pembatasan 15 kuota porsi), dan strategi negosiasi murni berasal dari keterampilan merespons keluhan mitra kerja di lapangan. Bukti artefak fisik/log menjadi jaminan validasi realitas proyek ini.
-
-## Feedback dan tindak lanjut
-
-**Feedback yang diterima:** Pelaksana lapangan sangat menghargai ketika target uji coba diturunkan (hanya 3 menu). Konfirmasi verbal, *"Nah, kalau cuma ayam sama telur sih aman,"* membuktikan bahwa solusi yang *feasible* (bisa dijalankan) jauh lebih bernilai ketimbang solusi yang canggih namun menakutkan secara operasional.
-
-**Adaptation/replay:** Mengurangi cakupan proyek (*scope reduction*) secara drastis dari "digitalisasi seluruh menu" menjadi sekadar "uji coba 3 menu pasti" untuk membypass birokrasi perizinan kepada pemilik kantin.
-
-**Next practice:** Saya akan membiasakan diri untuk selalu membawa 2 opsi cadangan (*trade-off options*) sebelum meminta orang lain menyetujui tenggat waktu (*deadline*) pelaksanaan proyek.
+AI digunakan untuk membantu menyusun draf *agreement* dan memeriksa diksi yang masih ambigu. Wewenang perizinan stiker tetap dipegang sepenuhnya oleh pengelola gedung, bukan AI maupun rekan saya.
 
 ## Self-assessment
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Menahan ego teknis dan berfokus merumuskan solusi yang aman bagi hierarki mitra. |
-| Objective & State | 4 | Membimbing mitra melampaui keraguan hingga tercipta aksi kolaboratif nyata. |
-| Repertoire, Language & AI | 4 | Menggunakan *Agreement Formula* yang jelas memisahkan *owner* dan *deadline*. |
-| Response & Adaptation | 4 | Cepat menangkap hambatan struktural (*barrier*) dan merancang *trade-off* limitasi kuota. |
-| Agreement, Action & Relationship | 4 | Eksekusi nyata terbukti pada *Action Review* dengan artefak visual & log independen. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 3 | *Authority* dan *responsibility* setiap pihak dibedakan, serta kekeliruan mengenai pihak yang berwenang atas stiker telah dikoreksi |
+| Objective & State | 4 | *Desire–action gap* dipetakan menjadi empat *barrier* konkret lengkap dengan pemegang otoritasnya |
+| Repertoire, Language & AI | 3 | Tiga opsi beserta *trade-off* dijabarkan secara proporsional, dan diksi kabur diperiksa dengan bantuan AI |
+| Response & Adaptation | 4 | Masukan rekan mengenai opsi *Kosong* mendorong pembaruan formulir dengan menambahkan pilihan *Rusak* |
+| Agreement, Action & Relationship | 4 | *Scope*, *owner*, *deadline*, *evidence*, *stop rule*, dan *review* dirumuskan lengkap dengan kebebasan rekan untuk berhenti kapan saja |
 
-**Total:** 20 / 20
-
-::: {.assessor-only}
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total: 18/20, Lanjut.**
