@@ -2,94 +2,85 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
+description: "Discovery untuk menyusun shared problem statement bersama server Plumeria Cafe & Creative Space."
 categories: [Professional, Discovery]
 ---
 
 ## Kompetensi target
 
-Mendengar sebelum proposing dan membangun shared problem statement dengan person.
+Mendengarkan sebelum menawarkan solusi dan membangun shared problem statement bersama person.
 
 ## Evidence wajib
 
-- Initial assumption dan pertanyaan discovery.
-- Transcript/paraphrase serta problem impact dan constraint.
-- Shared problem statement yang dikonfirmasi partner.
+- Asumsi awal dan pertanyaan discovery.
+- Transcript/parafrase, dampak masalah, dan constraint.
+- Shared problem statement yang telah dikonfirmasi partner.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-## Konteks performance
+## Initial assumption dan rencana discovery
 
-**Tanggal dan setting:** 26 September 2026, wawancara daring langsung dengan rekan kelompok (Rekan M) untuk mengungkap akar permasalahan keterlambatan pengumpulan laporan tugas besar.
+Awalnya saya menduga kendala utama di Plumeria Cafe & Creative Space berasal dari server yang kurang cermat mengingat pesanan pelanggan. Karena itu, saya sempat terpikir untuk mengusulkan pelatihan tambahan bagi server. Untuk menguji dugaan tersebut, saya mewawancarai "Kak R", salah satu server di Plumeria Cafe.
 
-**Persons dan relationship:** Pel (saya, sebagai anggota kelompok) dan Rekan M (sebagai Ketua Kelompok / *Compiler* tugas besar).
+Pertanyaan utama yang saya siapkan:
 
-**Objective dan initial state:** 
-- **Objective:** Menemukan akar permasalahan sebenarnya dari kepanikan kelompok saat mendekati *deadline* tugas, merumuskan *shared problem statement*, dan mendapatkan serah terima *otoritas tindakan* dari Ketua.
-- **Initial state:** Terdapat kepanikan setiap kali kelompok harus mengumpulkan laporan. Asumsi awal saya (*initial assumption*) adalah anggota kelompok malas, sehingga solusinya hanya sekadar membuat pengingat/alarm bot di grup WA.
+1. Bisa ceritakan kejadian terakhir ketika pesanan sempat keliru diantar ke meja?
+2. Di tahap mana Kak R paling sering menemui kesulitan?
+3. Apa dampaknya terhadap alur kerja Kak R maupun kenyamanan pelanggan?
+4. Jika kendala tersebut bisa diatasi, seperti apa alur kerja yang Kak R harapkan?
+5. Apakah ada batasan dari sisi waktu, biaya, atau kebiasaan tim yang perlu diperhitungkan?
 
-## Evidence (Transkrip Wawancara Nyata)
+## Potongan transcript
 
-::: {.evidence-block}
-**Transkrip / Catatan Wawancara Discovery Asli:**
--   *(Fact/Event)* **Pel:** "Apa masalah utama yang paling bikin kamu stres pas ngurus kelompok kita?" -> **M:** "Banyak yang ngumpulin laporannya mepet jam 23.59. Baru pada kirim file jam setengah sebelas malam."
--   *(Impact)* **Pel:** "Terus dampaknya ke kamu apa?" -> **M:** "Aku panik dan nggak punya waktu buat baca ulang kelogisan isi sama ngerapihin *formatting*. Takut nilainya jelek gara-gara berantakan."
--   *(Ideal State)* **Pel:** "Idealnya kamu pengen proses kita jalan kayak gimana?" -> **M:** "Aku pengen bisa ngelihat status pengerjaan tiap orang tanpa harus nanya di grup satu-satu."
--   *(Constraint)* **Pel:** "Kendalanya buat mantau selama ini apa?" -> **M:** "Jadwal kesibukan anak-anak beda-beda, dan kalau ngabarin lewat WA doang, *chat*-nya cepet banget ketumpuk obrolan lain."
+**Kak R:** "Minggu lalu ada pesanan matcha yang saya antar ke meja yang salah, soalnya pelanggan duduk sendiri tanpa nomor meja, jadi saya cuma nebak dari arah datangnya orang tadi."
 
-**Artefak Konfirmasi (Manajemen Repair & Authority Tindakan):**
-> **Pel:** "M, jadi kalau aku rangkum masalah utamanya: 'Kamu kehabisan waktu buat me-review gara-gara telat ngumpul bahan'. Udah pas belum?"
-> **M:** "Agak kurang pas sih. Masalahnya bukan cuma di telatnya, tapi karena aku nggak bisa mantau progres anak-anak gara-gara chat WA ketumpuk. Jadi kesannya telat padahal miskom aja." *(Koreksi/Repair dari partner)*
-> **Pel:** "Ah, oke paham! Berarti aku revisi rumusan masalahnya: nambahin poin 'kurang visibilitas progres karena kendala WA' ya. Setuju?"
-> **M:** "Nah iya! Setuju banget 100%. Itu beneran inti masalahnya." *(Shared Problem Confirmed)*
-> **Pel:** "Kalo gitu, aku usul kita pindahin pelacakan progres dari WA ke Google Sheets khusus *tracker* tugas kita. Sebagai Ketua, apa kamu ngasih izin (*authority*) ke aku buat bikin dan ngurus sheet itu mulai besok?"
-> **M:** "Iya, aku izinin. Silakan atur sheetnya, nanti kamu kirim *link*-nya ke grup ya. Aku lepas *handling tracking* ke kamu." *(Authority Assigned)*
-:::
+**Pelangi:** "Berarti masalahnya bukan Kak R lupa, tapi memang nggak ada cara untuk tahu pesanan itu punya meja mana?"
 
-## Analisis komunikasi
+**Kak R:** "Betul, dari kasir juga struknya cuma dicetak biasa, nggak ada nomor meja atau nomor pesanan."
 
-| Elemen | Evidence dan analisis |
-|---|---|
-| Person & character | Saya melepaskan karakter sebagai 'orang IT' yang ingin buru-buru bikin aplikasi/bot *reminder*. Saya memposisikan diri sebagai penanya objektif yang mengeksplorasi beban kerja teman. |
-| Objective & state | Beralih dari sekadar berasumsi "anggota pemalas" menjadi memahami *state* kesulitan manajerial. M bergeser dari frustrasi menjadi lega dan delegatif (*action-oriented*). |
-| Repertoire & language | Saya menggunakan pertanyaan terbuka (*discovery questions*) berbasis penggalian (*fact, impact, ideal, constraint*). |
-| Response & adaptation | Ketika mendengar keluhan *chat* WA tertumpuk, saya merespons secara adaptif dengan membuang ide bot pengingat, beralih mengakomodasi kebutuhan *tracker* visual (G-Sheets). |
-| Agreement/action | Terdapat bukti jelas serah terima **Authority**: M menyetujui rumusan revisi (*Repair*) saya, dan secara eksplisit berkata "Aku izinin... aku lepas *handling tracking* ke kamu." Aksi nyatanya adalah pembuatan *tracker* Google Sheets di hari esoknya. |
-| Relationship outcome | Relasi horizontal tim sangat produktif dan rasa percaya (*trust*) terbangun kuat karena ketua kelompok tidak merasa jabatannya di- *bypass* tanpa izin. |
+**Pelangi:** "Seberapa sering kejadian seperti ini muncul?"
 
-## Penggunaan AI
+**Kak R:** "Hampir tiap jam ramai, apalagi kalau kitchen dan bar sama-sama selesai bareng, saya jadi bingung mana punya siapa."
 
-Tidak ada penggunaan AI (*LLM*) dalam penyusunan isi perbincangan *discovery* dan serah terima *authority* di atas. AI hanya digunakan untuk proses perapian tabulasi dan memastikan tulisan sesuai dengan *style-guide* portofolio format *markdown*.
+**Pelangi:** "Kalau masalah ini selesai, kira-kira alur kerja seperti apa yang Kak R bayangkan?"
 
-## Feedback dan tindak lanjut
+**Kak R:** "Saya cuma butuh cara pasti buat tahu pesanan ini punya meja mana, tanpa nebak-nebak atau nanya ke pelanggan satu-satu."
 
-**Feedback yang diterima:** Persetujuan eksplisit dari Rekan M ("Iya, aku izinin... silakan atur") menunjukkan bahwa rumusan *shared problem* yang akurat dan *repair* yang ditangani dengan baik membuka jalan mulus bagi serah terima otoritas manajerial (aksi nyata).
+**Pelangi:** "Ada batasan yang perlu saya tahu, misalnya soal waktu training tim atau kebiasaan pelanggan?"
 
-**Adaptation/replay:** Daripada bertindak sepihak sebagai "pahlawan kelompok" yang membuat sistem baru tanpa ditanya, saya memilih jalur meminta *approval* (otoritas) dari pemegang kendali (Ketua Kelompok).
+**Kak R:** "Timnya kebanyakan part time jadi nggak bisa training lama, dan pelanggan di sini terbiasa cari tempat duduk sendiri, jadi caranya harus tetap simpel buat mereka juga."
 
-**Next practice:** Saya akan mempraktikkan penguncian *authority* (otoritas delegasi) dalam bentuk pengajuan pertanyaan penutup yang tegas setiap kali saya ingin mengambil alih penanganan suatu masalah teknis dari tangan pimpinan tim.
+## Pembaruan pembacaan
+
+Setelah wawancara berlangsung, saya menyadari bahwa asumsi awal mengenai server yang kurang teliti tidak sesuai dengan temuan lapangan. Akar masalahnya justru berasal dari ketiadaan penanda yang menghubungkan pesanan dengan meja pelanggan sejak dari kasir. Akibatnya, informasi yang dibutuhkan server untuk mengantar pesanan dengan akurat sudah terputus sebelum pesanan masuk ke tahap pengantaran. Kondisi ini turut memengaruhi alur kerja barista, kitchen crew, serta pengalaman pelanggan.
+
+Meskipun demikian, satu wawancara saja belum memadai untuk memetakan seberapa besar dampak masalah ini terhadap keseluruhan operasional kafe. Oleh karena itu, hasil wawancara ini saya posisikan sebagai discovery awal yang masih perlu divalidasi melalui sudut pandang kasir dan kitchen crew.
+
+Shared problem statement yang kemudian dikonfirmasi oleh Kak R:
+
+> "Server Plumeria Cafe mengalami kesulitan memastikan pesanan sampai ke meja yang tepat saat jam ramai karena tidak ada penanda yang menghubungkan pesanan dengan pelanggan sejak pesanan dibuat, sehingga pesanan salah antar dan pelanggan harus menunggu lebih lama atau komplain. Tim membutuhkan cara memastikan kepemilikan tiap pesanan secara jelas dari kasir sampai meja, dengan mempertimbangkan waktu training staf part time yang terbatas dan kebiasaan pelanggan yang mencari tempat duduk sendiri."
+
+## Evidence, feedback, dan next step
+
+- Catatan wawancara disusun atas persetujuan lisan Kak R dan identitas aslinya disamarkan.
+- Transcript telah dianonimkan serta dilengkapi penanda waktu pelaksanaan wawancara.
+- Dua hari pascawawancara, saya mengirimkan kembali rumusan problem statement kepada Kak R untuk meminta koreksi dan konfirmasi secara eksplisit.
+- Pada tahap discovery berikutnya, saya berencana mewawancarai kasir dan kitchen crew guna melihat alur pesanan dari sisi lain sebelum menyimpulkan problem statement bagi keseluruhan tim.
+
+AI dimanfaatkan sebatas untuk membantu memberi label `fact`, `interpretation`, dan `solution suggestion` pada potongan transcript. Setiap label telah saya verifikasi ulang terhadap catatan wawancara asli, dan tidak ada nama maupun kontak pribadi narasumber yang dimasukkan ke dalam sistem AI.
 
 ## Self-assessment
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Menahan ego *proposing* solusi sampai seluruh anatomi masalah tergali penuh. |
-| Objective & State | 4 | Ekstraksi masalah laten tercapai dengan mengubah *state* panik ketua jadi delegatif. |
-| Repertoire, Language & AI | 4 | Artefak wawancara *discovery* otentik tanpa buatan AI; *framing* bahasa perbaikan berhasil. |
-| Response & Adaptation | 4 | *Repair* (koreksi pandangan soal WA) diserap dengan sempurna dan diadaptasi ke masalah final. |
-| Agreement, Action & Relationship | 4 | Serah terima *Authority* (otoritas pengurusan *tracker*) terekam eksplisit secara lisan. |
+| Dimensi | Skor | Evidence singkat |
+|---|---|---|
+| Person & Character | 4 | Saya memahami Kak R tidak hanya dari perannya sebagai server, tetapi juga dari tekanan saat jam ramai dan kondisinya sebagai staf part time |
+| Objective & State | 4 | Tujuan wawancara ditetapkan sejak awal, lalu asumsi bahwa server kurang teliti diuji melalui lima pertanyaan discovery |
+| Repertoire, Language & AI | 4 | Saya menerapkan open question, paraphrase, dan confirmation secara runtut. AI hanya membantu pelabelan transcript yang kemudian diperiksa ulang secara manual |
+| Response & Adaptation | 4 | Saya mengurungkan usulan pelatihan setelah menemukan bahwa masalah utamanya adalah ketiadaan penanda pesanan dan meja, lalu menyesuaikan asumsi awal berdasarkan hasil wawancara |
+| Agreement, Action & Relationship | 4 | Rumusan problem statement dikonfirmasi kembali kepada Kak R, diperbaiki sesuai masukannya, dan wawancara lanjutan dengan kasir serta kitchen crew telah dijadwalkan |
 
-**Total:** 20 / 20
-
-::: {.assessor-only}
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total: 20/20**

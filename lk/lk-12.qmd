@@ -18,13 +18,13 @@ Lembar kerja ini dirancang untuk melatih peran Anda sebagai **Fasilitator** atau
 ---
 
 ## IDENTITAS KELOMPOK
-*   **Kasus/Isu Komunitas:** __________________________________________________
-*   **Nama Anggota Kelompok (Peran):**
-    1.  ___________________________________ (Fasilitator)
-    2.  ___________________________________ (Peran Pemangku Kepentingan A: ______________)
-    3.  ___________________________________ (Peran Pemangku Kepentingan B: ______________)
-    4.  ___________________________________ (Peran Pemangku Kepentingan C: ______________)
-    5.  ___________________________________ (Peran Pemangku Kepentingan D: ______________)
+-   **Kasus/Isu Komunitas:** Aturan Pemakaian Bersama Unit Refill Air Minum di Gedung Kuliah pada Jam Ramai (Pukul 11.30–13.30 WIB)
+-   **Nama Anggota Kelompok (Peran):**
+  1.  Pelangi (Fasilitator)
+  2.  Raka (Peran Pemangku Kepentingan A: Mahasiswa pengguna harian)
+  3.  Pak Budi (Peran Pemangku Kepentingan B: Petugas pengisi galon)
+  4.  Nada (Peran Pemangku Kepentingan C: Pengurus kegiatan mahasiswa)
+  5.  Bapak G (Peran Pemangku Kepentingan D: Pengelola gedung)
 
 ---
 
@@ -33,10 +33,10 @@ Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing
 
 | Pemangku Kepentingan | Posisi Kaku (Tuntutan Eksplisit) | Fakta Objektif (Apa yang benar-benar terjadi/terlihat) | Interpretasi Subjektif (Apa narasi/asumsi batin mereka) | Nilai Hidup / Kebutuhan Dasar (Mengapa hal ini penting bagi mereka) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A:**<br>*(Contoh: Warga Lansia)* | *"Taman harus ditutup total setelah jam 9 malam!"* | Taman menjadi tempat berkumpul anak muda hingga pukul 11 malam. | *"Anak muda zaman sekarang tidak punya sopan santun dan merusak ketertiban."* | Ketenangan istirahat, kesehatan fisik, rasa aman di hari tua. |
-| **Pihak B:**<br>*(Contoh: Remaja/Anak Muda)* | *"Jangan batasi jam taman, kami butuh ruang berkumpul!"* | Tidak ada ruang publik alternatif selain taman tersebut yang gratis. | *"Orang tua terlalu kaku dan selalu mencurigai aktivitas anak muda."* | Ruang ekspresi diri, koneksi sosial, kebebasan berekreasi. |
-| **Pihak C:**<br>*(Contoh: Pedagang Kecil)* | *"Kami bebas berjualan kapan saja di area dalam taman."* | Pendapatan harian dari pengunjung taman menyokong kebutuhan pokok keluarga. | *"Jika dilarang, mereka ingin mematikan mata pencaharian rakyat kecil."* | Kelangsungan hidup ekonomi keluarga, kemandirian finansial. |
-| **Pihak D:**<br>*(Contoh: Pengelola Taman)* | *"Kami tidak bertanggung jawab atas ketertiban malam hari."* | Anggaran pemeliharaan terbatas, tidak ada petugas keamanan malam. | *"Warga terlalu banyak menuntut tanpa mau berkontribusi menjaga taman."* | Efisiensi operasional, kepatuhan aturan, keterbatasan sumber daya. |
+| **Pihak A:**<br>*(Mahasiswa pengguna harian)* | *"Batasi satu botol per orang pada pukul 11.30 sampai 13.30!"* | Unit kosong 5 dari 9 pengecekan di satu unit selama 3 hari, dan pukul 12.00 kosong di ketiga hari. | *"Pengisian dalam jumlah besar oleh panitia kegiatan yang menghabiskan air di jam makan siang."* | Akses yang adil dan kepastian ketersediaan air di jeda kuliah yang singkat. |
+| **Pihak B:**<br>*(Petugas pengisi galon)* | *"Tambah petugas bila ingin unit lebih sering diisi!"* | Jadwal isi ulang ditetapkan pihak lain, dan galon berat diangkat oleh petugas yang jumlahnya sedikit. | *"Pengguna hanya menuntut air selalu penuh tanpa memikirkan beratnya mengangkat galon di jam ramai."* | Keselamatan kerja, beban fisik terkendali, dan tidak disalahkan. |
+| **Pihak C:**<br>*(Pengurus kegiatan mahasiswa)* | *"Jangan batasi jumlah botol yang boleh diisi!"* | Menjelang acara mahasiswa, panitia mengisi beberapa botol/wadah sekaligus untuk konsumsi panitia dan peserta. | *"Mahasiswa pengguna harian ingin membatasi dan mempersulit kelancaran kegiatan kemahasiswaan."* | Kegiatan mahasiswa berjalan lancar dan hemat biaya tanpa membeli air kemasan. |
+| **Pihak D:**<br>*(Pengelola gedung)* | *"Tidak ada anggaran untuk menambah unit atau petugas baru."* | Anggaran pemeliharaan gedung terbatas dan belum ada data pemakaian unit refill per jam. | *"Berbagai pihak mengajukan tuntutan operasional tanpa didukung data pemakaian yang jelas."* | Tata kelola fasilitas yang tertib dan anggaran yang dapat dipertanggungjawabkan. |
 
 ---
 
@@ -45,15 +45,13 @@ Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing
 
 ### **Latihan Reframing Mandiri:**
 1.  **Bingkai Serangan Awal:** *"Pedagang kaki lima liar itu mengotori lingkungan taman dan membuat lansia tidak nyaman!"*
-    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menjaga kebersihan dan ketenangan lingkungan taman untuk warga, sekaligus memastikan pedagang memiliki ruang yang layak untuk mencari nafkah?"*
+  -   **Reframing Kolaboratif:** *"Bagaimana kita bisa menjaga kebersihan dan ketenangan lingkungan taman untuk warga, sekaligus memastikan pedagang memiliki ruang yang layak untuk mencari nafkah?"*
 2.  **Bingkai Serangan Awal:** *"Anak-anak muda berisik itu merusak fasilitas taman dan mengganggu jam tidur malam!"*
-    *   **Reframing Kolaboratif:** *"Bagaimana kita bisa menyediakan ruang ekspresi malam yang aman bagi anak muda, tanpa mengorbankan hak istirahat dan ketenangan malam warga sekitar?"*
+  -   **Reframing Kolaboratif:** *"Bagaimana kita bisa menyediakan ruang ekspresi malam yang aman bagi anak muda, tanpa mengorbankan hak istirahat dan ketenangan malam warga sekitar?"*
 
 ### **Draf Bingkai Masalah Bersama Kelompok Anda:**
 Sempurnakan kalimat masalah bersama yang akan didebatkan dalam sesi deliberasi kelompok Anda:
-> *"Bagaimana kita bisa..."*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> *"Bagaimana kita bisa memenuhi kebutuhan bersama atas ketersediaan air minum di unit refill pada jam ramai (pukul 11.30–13.30) secara adil, tanpa menyalahkan kelompok mana pun, tanpa menambah beban pengangkatan galon petugas, dan tanpa melampaui anggaran pengelola gedung?"*
 
 ---
 
@@ -62,16 +60,14 @@ Fasilitator memiliki tanggung jawab mutlak untuk menjaga keadilan proses komunik
 
 1.  **Ingat Aturan Emas:** Kehadiran fisik tidak sama dengan partisipasi, dan keheningan seseorang sama sekali bukan tanda persetujuan.
 2.  **Intervensi Suara Sunyi:** Jika ada pihak yang mendominasi dan pihak lain terdiam, ajukan pertanyaan penyelidikan yang aman:
-    *   *“Pak/Ibu [Nama Pihak yang Diam], kami ingin mendengar pandangan Anda dari sudut pandang peran Anda. Apa yang paling Anda khawatirkan jika opsi ini dijalankan?”*
+  -   *“Pak/Ibu [Nama Pihak yang Diam], kami ingin mendengar pandangan Anda dari sudut pandang peran Anda. Apa yang paling Anda khawatirkan jika opsi ini dijalankan?”*
 3.  **Parafrasa Netral:** Ketika perdebatan mulai memanas, terjemahkan kalimat emosional menjadi kebutuhan dasar:
-    *   *“Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap pendapatan keluarga Anda, benarkah demikian?”*
+  -   *“Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap pendapatan keluarga Anda, benarkah demikian?”*
 
 ### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
-*   *Siapa pemangku kepentingan yang paling dominan di awal?* ___________________________________
-*   *Siapa pemangku kepentingan yang paling pasif/diam?* _______________________________________
-*   *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?*
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+-   *Siapa pemangku kepentingan yang paling dominan di awal?* Mahasiswa pengguna harian dan Pengurus kegiatan mahasiswa yang langsung beradu argumen mengenai pembatasan satu botol per orang.
+-   *Siapa pemangku kepentingan yang paling pasif/diam?* Petugas pengisi galon yang belum menyampaikan pandangannya sebelum pemungutan suara dimulai.
+-   *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?* Saya menahan untuk tidak memulai pengambilan keputusan dengan *voting*, lalu memandu putaran berbicara bergiliran dan menanyakan langsung kepada petugas mengenai kendala jadwal serta beban fisik pengangkatan galon. Dari jawaban beliau terungkap bahwa jadwal isi ulang bisa digeser sebelum pukul 12.00 tanpa menambah frekuensi angkat galon harian.
 
 ---
 
@@ -81,26 +77,26 @@ Ketika para pemangku kepentingan memiliki kekhawatiran dan prediksi risiko yang 
 ### **Formulir Desain Kesepakatan Pilot Komunitas:**
 
 1.  **Nama Program Uji Coba (Pilot):**
-    __________________________________________________________________________________________
+    Pilot Pengaturan Jadwal Isi Ulang & Pemesanan Pengisian Jumlah Besar Unit Refill Gedung Kuliah
 2.  **Durasi Eksperimen (Maksimal 2-4 minggu):**
-    *   Tanggal Mulai: _______________ s/d Tanggal Selesai: _______________
+-   Tanggal Mulai: Senin, 23 November 2026 s/d Tanggal Selesai: Jumat, 4 Desember 2026 (2 minggu)
 3.  **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
-    *   **Siapa** melakukan **Apa**, **Kapan**, dan apa **Definisi Selesai**-nya?
+-   **Siapa** melakukan **Apa**, **Kapan**, dan apa **Definisi Selesai**-nya?
     
 | Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
 | :--- | :--- | :--- | :--- |
-| **Pihak A:** | | | |
-| **Pihak B:** | | | |
-| **Pihak C:** | | | |
-| **Pihak D:** | | | |
+| **Pihak A:** Mahasiswa pengguna harian | Melaporkan status ketersediaan unit lewat pemindaian stiker QR tanpa menegur pengguna lain secara langsung. | Selama masa pilot (23 Nov – 4 Des 2026) | Status unit terlaporkan secara anonim dan tidak terjadi teguran langsung antarpenghuni gedung. |
+| **Pihak B:** Petugas pengisi galon | Menggeser satu jadwal pengisian ulang unit utama agar dilakukan sebelum pukul 12.00 WIB. | Setiap hari kerja sebelum pukul 12.00 WIB (23 Nov – 4 Des 2026) | Unit utama terisi penuh menjelang pukul 12.00 tanpa menambah total frekuensi angkat galon harian. |
+| **Pihak C:** Pengurus kegiatan mahasiswa | Memesan pengisian lebih dari 3 botol lewat formulir (mencantumkan nama kegiatan saja) dan mengisi di luar pukul 11.30–13.30. | Pemesanan H-1; pengisian di luar jam 11.30–13.30 WIB | Pengisian jumlah besar terjadwal di luar jam ramai tanpa mengganggu antrean makan siang. |
+| **Pihak D:** Pengelola gedung | Menerbitkan izin tertulis pelaksanaan pilot dan memasang pengumuman netral tanpa menyebut kelompok mana pun. | Paling lambat Jumat, 20 November 2026 pukul 15.00 WIB | Surat izin terbit dan pengumuman netral terpasang rapi di dekat unit refill. |
 
 4.  **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
-    *   *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
-        ______________________________________________________________________________________
-    *   *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
-        ______________________________________________________________________________________
+-   *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
+        Pengurus kegiatan mahasiswa khawatir kewajiban memesan H-1 menyulitkan kegiatan yang sifatnya mendadak (catatan *dissent*), serta adanya potensi teguran antarpengguna di lapangan.
+-   *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
+        Pilot dihentikan pada hari itu juga apabila ada satu kegiatan mahasiswa yang terhambat, cukup dengan mengirim satu pesan **"berhenti"** kepada fasilitator (Pelangi). Selain itu, teguran hanya dilakukan melalui form dan keluhan diteruskan ke pengelola setelah terdapat dua keluhan tertulis dari pihak berbeda.
 5.  **Jadwal Evaluasi Bersama (Kapan semua pihak akan duduk kembali untuk meninjau data hasil uji coba?):**
-    *   Hari/Tanggal: _______________________ Waktu & Tempat: _______________________
+-   Hari/Tanggal: Jumat, 4 Desember 2026 Waktu & Tempat: Pukul 16.00 WIB, Ruang Diskusi Gedung Kuliah (terbuka untuk seluruh pihak)
 
 ---
 
@@ -109,21 +105,19 @@ Keberhasilan pengelolaan komunitas diukur dari dua jalur secara seimbang. Isilah
 
 ### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
 Apakah kesepakatan pilot yang dirancang realistis, terukur, adil, dan mampu mengatasi akar masalah bersama?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+-   [X] **Skor: 4 / 5**
+-   *Justifikasi Bukti:* Tiga dari empat pihak menerima pilot dua minggu tanpa catatan dan pengurus kegiatan menerima dengan catatan *dissent* yang tetap dipertahankan untuk diuji saat review, lengkap dengan pembagian jadwal isi ulang sebelum pukul 12.00, mekanisme form pemesanan besar, serta jadwal pengecekan fasilitator pukul 10.00, 12.00, dan 14.00.
 
 ### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
 Apakah selama proses negosiasi, rasa hormat, kenyamanan emosional, kebebasan memilih, dan martabat batin masing-masing pihak tetap terjaga dengan utuh? Apakah mereka siap bekerja sama kembali di masa depan?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+-   [X] **Skor: 5 / 5**
+-   *Justifikasi Bukti:* Penggunaan bingkai "kebutuhan bersama atas air pada jam ramai" menghindarkan semua pihak dari saling menyalahkan, putaran bergiliran memberi ruang aman bagi petugas pengisi galon, dan keberadaan *safeguard* tombol darurat "berhenti" menjaga otonomi serta kenyamanan tiap kelompok.
 
 ---
 
 ### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
 *Petunjuk: Jika Anda menggunakan bantuan AI (seperti chatbot) dalam menyusun kalimat reframing, menganalisis peran, atau menyusun draf kesepakatan ini, deklarasikan secara jujur di bawah ini.*
 
-*   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya / Tidak]**
-*   *Jika Ya, apa peran AI dalam membantu kelompok Anda? (Contoh: Menyarankan alternatif kalimat reframing kolaboratif)*
-    __________________________________________________________________________________________
-*   *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?*
-    __________________________________________________________________________________________
+-   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya]**
+-   *Jika Ya, apa peran AI dalam membantu kelompok Anda?* Menyarankan alternatif kalimat *reframing* kolaboratif dan memeriksa apakah ringkasan kesepakatan menghilangkan catatan ketidaksepakatan (*dissent*).
+-   *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?* Saya menolak saran AI yang menjadikan pembatasan satu botol per orang sebagai opsi unggulan karena tidak adil bagi kebutuhan pengurus kegiatan mahasiswa, serta tidak mengunggah transkrip yang memuat nama asli ke dalam AI.

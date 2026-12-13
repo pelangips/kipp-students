@@ -5,9 +5,9 @@ title: "Lembar Kerja Bab 13"
 # Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
 ## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
 
-### **Nama Kelompok:** ____________________  
-### **Anggota Kelompok:** ___________________  
-### **Tanggal & Sesi Kelas:** ______________  
+### **Nama Kelompok:** Kelompok 4 (Kelas K-01)  
+### **Anggota Kelompok:** Pelangi, Raka, Nada, Bening  
+### **Tanggal & Sesi Kelas:** Kamis, 3 Desember 2026 / Sesi Kelas K-01  
 
 ---
 
@@ -23,20 +23,13 @@ Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangku
 Sebelum menyebarkan pesan ke publik luas, Anda harus mengidentifikasi "harta karun makna" yang tidak boleh hilang atau rusak saat diterjemahkan.
 
 ### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
-*(Contoh: Arsitektur basis data terdistribusi dengan enkripsi end-to-end, metode pertanian permakultur untuk lahan kritis, atau algoritma penjadwalan bus listrik).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Sistem Pelaporan Status Unit Refill Air Minum Berbasis Pemindaian Kode QR (*Crowdsourced Status Reporting* dengan Validasi Ambang Kecocokan).
 
 ### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
-*(Tuliskan penjelasan asli yang biasa Anda gunakan dalam laporan teknis atau makalah ilmiah).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Sistem pelaporan status ketersediaan unit refill berbasis *crowdsourced input* menggunakan pemindaian kode QR secara anonim tanpa autentikasi identitas, dilengkapi pencatatan waktu otomatis (*timestamp*), mekanisme kedaluwarsa status (*stale status threshold*), serta validasi silang dengan ambang kecocokan minimal 7 dari 9 pengecekan lapangan sebelum ekspansi bertahap dijalankan.
 
 ### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
-*(Jika semua istilah rumit di atas dibuang, fakta atau manfaat mendasar apa yang sebenarnya wajib dipahami oleh publik?)*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Pertama, melapor kondisi unit air minum cukup dilakukan dalam satu ketukan lewat QR dan tanpa mencantumkan nama. Kedua, data yang ada masih merupakan data awal dari satu unit selama tiga hari (kosong lima dari sembilan pengecekan, termasuk pukul 12.00 di ketiga hari), sehingga penyebab unit kosong belum diketahui dan sistem ini tidak menuduh petugas maupun kelompok kegiatan mana pun. Ketiga, sistem hanya diperluas jika laporan cocok dengan pengecekan langsung dan pengelola gedung memberi izin tertulis.
 
 ---
 
@@ -46,10 +39,10 @@ Mari bersihkan penjelasan Anda dari kata-kata yang memisahkan Anda dengan penden
 
 | No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
 |----|----------------------------------------|----------------------------------------------------|
-| 1  | *Contoh: Enkripsi End-to-End*          | *Penyegelan pesan digital yang hanya bisa dibuka oleh pengirim dan penerima* |
-| 2  |                                        |                                                    |
-| 3  |                                        |                                                    |
-| 4  |                                        |                                                    |
+| 1  | *Crowdsourced input*                   | Laporan bersama dari para pengguna yang sedang mengisi botol di dekat unit air minum |
+| 2  | *Timestamp*                            | Catatan jam otomatis saat laporan dikirim sehingga pembaca tahu kapan unit terakhir dicek |
+| 3  | *Stale status*                         | Status laporan lama yang otomatis tidak berlaku lagi karena sudah terlalu lama tidak diperbarui |
+| 4  | *Validasi ambang 7 dari 9*             | Pemeriksaan kecocokan langsung di lapangan minimal 7 kali tepat dari 9 kali pengecekan sebelum dipasang di unit lain |
 
 ---
 
@@ -60,97 +53,44 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 ---
 
 ### **FORMAT A: BAHASA LISAN KILAT (PITCH 30 DETIK)**
-*   **Target Situasi:** Pertemuan tidak sengaja di lorong, pembuka video pendek (TikTok/Reels), atau pembuka presentasi umum.
-*   **Aturan:** Maksimal 45 kata. Fokus pada daya tarik emosional, relevansi langsung, dan ajakan tanpa taktik bombastis (*no clickbait*).
-*   **Formula:** **Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan**.
+-   **Target Situasi:** Pertemuan tidak sengaja di lorong, pembuka video pendek (TikTok/Reels), atau pembuka presentasi umum.
+-   **Aturan:** Maksimal 45 kata. Fokus pada daya tarik emosional, relevansi langsung, dan ajakan tanpa taktik bombastis (*no clickbait*).
+-   **Formula:** **Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan**.
 
 > **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
-> " ________________________________________________________________________________________
->   ________________________________________________________________________________________
->   ________________________________________________________________________________________ "
+> "Pernah sudah jalan ke unit isi ulang air, ternyata airnya habis? Dalam tiga hari pengecekan di satu unit, lima dari sembilan kali unit kosong, termasuk tiap pukul 12.00. Lewat satu ketukan QR tanpa nama, kita bisa saling memberi tahu. Mau coba sekali?"
 >   
-> *Jumlah Kata:* _____ kata.
+> *Jumlah Kata:* 44 kata.
 
 ---
 
 ### **FORMAT B: BAHASA LISAN MEKANIS (PENJELASAN 3 MENIT)**
-*   **Target Situasi:** Penjelasan di depan forum warga, sesi tanya jawab setelah presentasi, atau naskah video penjelasan (*explainer video*).
-*   **Aturan:** Menjelaskan mekanisme "bagaimana solusi bekerja" secara masuk akal menggunakan analogi sehari-hari tanpa membuang tabel atau diagram penting.
-*   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur (Risiko/Keterbatasan)**.
+-   **Target Situasi:** Penjelasan di depan forum warga, sesi tanya jawab setelah presentasi, atau naskah video penjelasan (*explainer video*).
+-   **Aturan:** Menjelaskan mekanisme "bagaimana solusi bekerja" secara masuk akal menggunakan analogi sehari-hari tanpa membuang tabel atau diagram penting.
+-   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur (Risiko/Keterbatasan)**.
 
 > **Naskah Penjelasan 3 Menit Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Bayangkan papan kecil bertuliskan "Ada / Habis" yang biasa digantung di depan warung makan supaya pembeli tidak perlu bertanya bolak-balik. Cara kerja stiker QR pada unit air minum isi ulang ini persis seperti papan tersebut, tetapi khusus untuk penghuni gedung kuliah yang sering terburu-buru di sela pergantian kelas. Bedanya dengan papan tulis biasa di warung, pemindaian QR ini mencatat jam laporan secara otomatis dan merangkum pola jam kosong per hari tanpa perlu ada orang yang menulis atau menghapus papan secara manual.
+>
+> Mekanismenya sederhana dan hanya butuh beberapa detik. Saat Anda berdiri di depan unit untuk mengisi botol, Anda cukup memindai stiker QR, lalu memilih satu dari tiga kondisi yang terlihat: "Ada air", "Kosong", atau "Rusak". Sistem tidak meminta nama, NIM, ataupun login akun. Hasil laporan tersebut kemudian dirangkum menjadi status terakhir beserta jam laporannya agar pengguna berikutnya bisa mengecek ketersediaan air sebelum berjalan jauh ke unit tersebut.
+>
+> Namun, ada batasan yang perlu kami sampaikan secara jujur sejak awal. Data yang kami miliki saat ini masih merupakan data awal dari pengecekan pada satu unit selama tiga hari—di mana dari sembilan kali pengecekan, unit kosong lima kali, termasuk pada pukul 12.00 di ketiga hari tersebut. Data ini hanya menunjukkan kapan unit kosong, belum menunjukkan penyebabnya, dan sama sekali tidak digunakan untuk menuduh petugas pengisi galon maupun kegiatan mahasiswa tertentu. Selain itu, stiker uji coba hanya akan diperluas ke unit lain apabila hasil laporan pengguna cocok dengan pengecekan lapangan minimal tujuh dari sembilan kali dan telah memperoleh izin tertulis dari pengelola gedung.
 
 ---
 
 ### **FORMAT C: BAHASA TULISAN PROFESIONAL (RINGKASAN 200 KATA)**
-*   **Target Situasi:** Siaran pers (*press release*), draf surat usulan kepada pengambil kebijakan, atau draf artikel populer di media massa.
-*   **Aturan:** Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.
+-   **Target Situasi:** Siaran pers (*press release*), draf surat usulan kepada pengambil kebijakan, atau draf artikel populer di media massa.
+-   **Aturan:** Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.
 
 > **Draf Ringkasan 200 Kata Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Mahasiswa pengguna unit air minum isi ulang di gedung kuliah sering mendapati unit dalam keadaan kosong saat jeda pergantian kelas. Berdasarkan sembilan kali pengecekan langsung pada satu unit selama tiga hari, unit tercatat kosong sebanyak lima kali, termasuk pada pukul 12.00 di ketiga hari tersebut. Hingga kini, penyebab pasti kekosongan unit tersebut belum diketahui karena belum tersedia catatan pola ketersediaan air dari waktu ke waktu.
+>
+> Untuk membantu pengguna saling berbagi informasi secara objektif, kami mengusulkan uji coba pelaporan status unit berbasis pemindaian stiker QR. Pengguna cukup memindai kode QR di unit dan memilih status "Ada air", "Kosong", atau "Rusak" dalam satu ketukan tanpa mencantumkan nama atau data pribadi. Sistem menampilkan status terakhir beserta jam laporan sehingga pengguna dapat mengetahui kondisi unit lebih awal.
+>
+> Rancangan uji coba ini menjaga keadilan bagi seluruh pihak di kampus. Laporan bersifat anonim, tidak menilai kinerja petugas pengisi galon, dan tidak menuduh kelompok kegiatan mahasiswa mana pun. Perluasan pemasangan stiker ke unit lain hanya berjalan apabila laporan uji coba cocok dengan pengecekan lapangan minimal tujuh dari sembilan kali serta memperoleh izin tertulis dari pengelola gedung.
 
 ---
 
 ### **FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM**
-*   **Target Situasi:** Poster infografis, slide presentasi utama, atau konten visual media sosial.
-*   **Aturan:** Jelaskan bagaimana Anda akan memvisualisasikan gagasan ini. Gambarkan sketsa kasarnya atau tuliskan rancangan elemen visual dan teks alternatifnya.
-
-```
-+-----------------------------------------------------------------------------------+
-| RANCANGAN SKETSA VISUAL / STRUKTUR LAYOUT                                         |
-| (Gambarkan kotak-kotak informasi, panah alur proses, dan judul utama)             |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-+-----------------------------------------------------------------------------------+
-```
-*   **Judul Visual (Tanpa Clickbait):** ______________________________________________________
-*   **Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:**  
-    *(Tuliskan 1-2 kalimat penjelasan visual untuk pembaca layar/layanan tunanetra)*  
-    > ______________________________________________________________________________________
-
----
-
-## **FASE 4: EVALUASI JALUR GANDA (EVALUATION ROADMAP)**
-
-Lakukan uji coba draf Anda kepada rekan kelompok lain (yang berperan sebagai "Publik Umum" yang tidak tahu detail teknis proyek Anda). Mintalah mereka memberikan penilaian jujur berdasarkan bukti perilaku yang mereka rasakan.
-
-### **Lembar Penilaian Rekan Sejawat (Skala 1 - 3)**
-*   **Skor 1:** Kurang/Membingungkan (Masih banyak jargon, distorsi makna, atau terasa manipulatif/clickbait).
-*   **Skor 2:** Cukup/Cukup Jelas (Esensi tersampaikan, namun analogi masih agak kaku atau ada beberapa detail yang menggantung).
-*   **Skor 3:** Sangat Baik/Jernih (Sangat mudah dipahami, bebas jargon, jujur menyertakan keterbatasan, dan menjaga martabat relasi).
-
-| Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
-|--------------------------|------------|------------------------------------------------|
-| **1. Kejernihan Esensi**  
-*(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | | |
-| **2. Kemerdekaan Audien**  
-*(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | | |
-| **3. Kelenturan Analogi**  
-*(Apakah analogi yang dipakai relevan dengan dunia publik?)* | | |
-| **4. Kejujuran Batas**  
-*(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | | |
-
-### **Rekomendasi Perbaikan untuk Putaran Kedua:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+-   **Target Situasi:** Poster infografis, slide presentasi utama, atau konten visual media sosial.
+-   **Aturan:** Jelaskan bagaimana Anda akan memvisualisasikan gagasan ini. Gambarkan sketsa kasarnya atau tuliskan rancangan elemen visual dan teks alternatifnya.

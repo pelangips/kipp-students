@@ -2,9 +2,9 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Evidence perubahan dari reaction menuju response melalui pembedahan fakta dan asumsi batin."
+description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
@@ -22,78 +22,60 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 [Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-## Konteks performance
+{{< include ../includes/evidence-template.md >}}
 
-**Tanggal dan setting:** 5-6 Mei 2026, koordinasi persiapan asistensi proyek Odoo via grup WhatsApp kelompok akademik.
+## Episode
 
-**Persons dan relationship:** Pel (saya) dan Rekan M (Rekan kelompok tugas akademik).
+**Event:** Dalam proyek kelompok Algoritma dan Pemrograman 1, kami sudah menyepakati penggunaan branch dan aturan commit di GitHub. Namun, salah satu anggota melakukan commit langsung ke branch `main` tanpa menunggu pengecekan. Akibatnya, beberapa kode yang sebelumnya dikerjakan anggota lain tertimpa dan terjadi conflict. Commit tersebut juga tidak disertai dokumentasi sehingga cukup membingungkan saat direview oleh asisten dosen. Setelah kejadian itu, anggota tersebut juga tidak menyampaikan permintaan maaf.
 
-**Objective dan initial state:** 
-- **Objective:** Mengubah respons dari asumsi internal yang menyalahkan ("kelompok tidak peduli") menjadi komunikasi proaktif untuk mengatur jadwal diskusi proyek Odoo sebelum asistensi.
-- **Initial state:** Mengalami kecemasan dan kekesalan karena pesan yang mengabarkan jadwal asistensi pada malam hari tidak dibalas sama sekali hingga keesokan harinya.
-
-## Evidence (Artefak Jurnal Internal & Transkrip Chat)
-
-::: {.evidence-block}
-**Artefak 1: Catatan Berpikir / Jurnal Internal (Direkam pada aplikasi Notes jam 08:15 pagi, sebelum mengirim chat)**
--   **Fakta/Event:** Pesan WA soal jadwal asistensi semalam (jam 21:18) tidak dibalas siapapun di grup sampai pagi ini.
--   **Initial Story (Cerita A):** "Kurang ajar banget mereka sengaja mengabaikan saya, maunya lepas tangan dari proyek ini."
--   **Alternatif Story (Cerita B):** "Bisa jadi mereka udah pada tidur semalam karena kirim pesannya kemalaman, lalu pagi ini mereka ada kelas matkul lain."
--   **Alternatif Story (Cerita C):** "Mereka mungkin baca pesannya tapi nunggu kepastian jadwal pribadi masing-masing sebelum mengiyakan (bingung mau balas apa)."
--   **Internal Agreement (Pilihan):** "Oke, Pel. Tahan emosinya. Daripada nuduh mereka kabur (Cerita A) terus bikin suasana grup canggung, mending *follow-up* nanti siang saat kelas mereka beres. Biarin dulu."
-
-**Artefak 2: Transkrip Eksternal (Tindak Lanjut ke Grup)**
-> **[5/5, 21:18] Pel:** tadi gw udah book asistensi jam 8 buat besok yak
-> **[5/5, 21:18] Pel:** ini odoo kita jadinya gmn deh😭
-> *(Tidak ada balasan hingga jeda yang diputuskan pada jurnal internal)*
-> **[5/6, 14:27] Pel:** sore ini pada kosong gaa
-> **[5/6, 14:32] Rekan M:** jam brpp
-> **[5/6, 14:38] Pel:** jam 4an gitu. bebas sih. mari kita bahas odoo odoo ini
-> **[5/6, 16:01] Rekan M:** jam 5 kurang bs gaa. mau dmn
-> **[5/6, 16:21] Pel:** online aja bole gaa udah tidak di nangor
-*(Diskusi Odoo berlanjut lancar via GMeet pada sore harinya)*
-:::
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Lapisan | Catatan Pelangi |
 |---|---|
-| Person & character | *Internal character* saya awalnya terjebak sebagai "Korban" (*victim narrative*). Melalui pencatatan jurnal internal, saya berhasil menggesernya menjadi *Reflective Learner* yang membedakan fakta dari asumsi. |
-| Objective & state | Berkat kesepakatan internal (*internal agreement*), *state* kepanikan pagi hari diredam, menghasilkan tindakan proaktif yang santai dan efektif pada siang harinya. |
-| Repertoire & language | Saya mengubah *self-talk* dari menyalahkan menjadi menavigasi kemungkinan logis. Bahasa eksternal yang di-*delay* (ditahan) terbukti lebih *inviting* dan kooperatif. |
-| Response & adaptation | Terdapat jeda objektif (*delay*) antara stimulus dan respons (diwujudkan melalui penulisan jurnal catatan/notes) yang mencegah saya merespons reaktif di pagi hari. |
-| Agreement/action | Proses negosiasi internal terwujud jelas dalam Catatan Berpikir. Di dunia luar, rekan M segera menanggapi *follow-up* dan menyepakati sesi kerja sore harinya. |
-| Relationship outcome | Relasi kerja kelompok aman dari perpecahan yang berisiko muncul jika narasi emosional (Cerita A) dilampiaskan langsung. |
+| Fact | Tim sudah menyepakati branch dan aturan commit, satu commit langsung ke `main` menimpa kode anggota lain hingga terjadi conflict, commit tidak disertai dokumentasi, dan tidak ada permintaan maaf setelah kejadian |
+| Initial story | "Anggota tersebut tidak bertanggung jawab dan tidak menghargai pekerjaan anggota lain. Padahal, alur kerja sudah disepakati dan kalau belum paham seharusnya bisa bertanya terlebih dahulu." |
+| Emotion/body signal | Marah dan kesal 9/10, disertai migrain dan sakit perut |
+| Reactive character | Bagian diri yang ingin terus menyimpan kekesalan dan menjadi ragu untuk memberikan tanggung jawab kepada anggota tersebut pada pekerjaan berikutnya |
+| Desired character | Bagian diri yang bisa membedakan dampak yang benar-benar terjadi dari asumsi, kemudian fokus pada penyelesaian masalah dan komunikasi dengan anggota yang bersangkutan |
 
-## Penggunaan AI
+Initial story saya sudah melampaui fakta yang ada. Yang benar-benar bisa dibuktikan hanya bahwa commit tersebut menimpa kode anggota lain, menyebabkan conflict, dan tidak memiliki dokumentasi. Saya tidak memiliki bukti bahwa hal tersebut dilakukan karena dia tidak menghargai anggota tim.
 
-Tidak ada proses analitik internal maupun penulisan jurnal *self-talk* yang dihasilkan oleh AI. Penggunaan AI (Gemini) semata-mata untuk merapikan format matriks dan dokumentasi *markdown*.
+## Alternative narratives
 
-## Feedback dan tindak lanjut
+1. **Belum tentu disengaja:** saya tidak punya bukti bahwa dia sengaja mengabaikan aturan yang sudah disepakati.
+2. **Mungkin belum memahami alurnya:** saya tidak tahu apakah dia benar-benar memahami aturan branch dan commit yang telah dibuat.
+3. **Ada kemungkinan faktor lain:** saya juga tidak tahu apakah dia sedang terburu-buru atau memiliki alasan lain ketika melakukan commit. Karena itu, saya tidak bisa langsung menyimpulkan bahwa tindakannya berarti dia tidak menghargai pekerjaan anggota lain.
 
-**Feedback yang diterima:** Rekan M membalas tepat setelah jam kelas mereka berakhir (14:32), secara langsung membuktikan bahwa narasi Alternatif B (mereka sedang fokus kelas pagi) adalah kenyataan lapangan.
+Ketiga alternatif tersebut membantu saya tetap berpegang pada fakta dan mengarahkan perhatian pada hal yang memang bisa saya kendalikan. Saya bisa fokus menyelesaikan masalah, menyampaikan keluh kesah dengan cara yang tetap sopan, dan mencari cara agar kesalahan yang sama tidak terjadi lagi tanpa harus menebak niat anggota tersebut.
 
-**Adaptation/replay:** Mengadaptasi komunikasi grup untuk tidak mengirim pesan konfirmasi krusial pada jam rawan (istirahat malam), serta melatih mekanisme menahan diri via *drafting notes*.
+## Internal conversation dan agreement
 
-**Next practice:** Saya akan merutinkan penulisan "Jurnal Tiga Narasi" (membuat 1 asumsi negatif vs 2 asumsi netral) setiap kali merasa marah atau diabaikan oleh orang lain sebelum memutuskan cara bertindak.
+> **Narasi Korban:** "Saya sudah berusaha mengatur alur kerja dengan baik, tapi kesalahan ini menambah pekerjaan saya dan tidak adanya permintaan maaf membuat saya merasa tidak dihargai."
+> **Narasi Analitis:** "Yang terbukti hanyalah commit tersebut menimpa kode dan tidak disertai dokumentasi. Saya belum tahu apakah dia sengaja melakukan itu atau memang belum memahami alurnya."
+> **Narasi Pertumbuhan:** "Kesalahan ini tetap perlu dibicarakan. Saya bisa menjelaskan dampaknya, lalu fokus mencari cara supaya masalahnya selesai."
+
+**Internal agreement:** saya akan mengajak anggota tersebut berbicara secara personal. Saya akan menjelaskan dampak dari commit langsung ke `main` tanpa menuduh alasan di balik tindakannya, kemudian mengajak dia menyepakati kembali alur kerja yang akan digunakan sampai proyek selesai. Sebelum melakukannya, saya juga meminta pendapat orang tua karena sebelumnya saya sempat menceritakan kejadian tersebut kepada mereka.
+
+## Evidence tindakan
+
+- Saya berbicara secara personal dengan anggota tersebut untuk menjelaskan dampak dari commit yang dilakukan.
+- Kami menyepakati kembali aturan penggunaan branch dan commit untuk pengerjaan selanjutnya.
+- Masalah dibicarakan secara pribadi, bukan di depan anggota kelompok lainnya, agar tidak berkembang menjadi konflik antaranggota.
+
+## Feedback, AI, dan refleksi
+
+Saya menyadari bahwa setiap anggota perlu benar-benar memahami alur kerja yang sudah disepakati. Saya tidak bisa hanya menganggap semua orang sudah memahami aturan tersebut. Saya juga perlu lebih memperhatikan kondisi diri ketika beberapa tugas besar datang bersamaan karena tekanan dan kelelahan dapat memengaruhi cara saya merespons masalah.
+
+AI digunakan untuk membantu menyusun dan merapikan jawaban berdasarkan isi Lembar Kerja Bab 2. Kejadian, emosi, sensasi tubuh, dan pembelajaran yang ditulis tetap berasal dari pengalaman dan refleksi saya sendiri. Nama anggota tim tidak dicantumkan secara spesifik untuk menjaga privasi.
+
+Next practice: ketika menghadapi kejadian serupa, saya akan berhenti sejenak untuk memisahkan fakta dari asumsi sebelum memberikan respons. Jika ada masalah dengan anggota tim, saya akan menyampaikannya secara personal dan membahas tindakan yang perlu diperbaiki daripada langsung menyimpulkan karakter orang tersebut.
 
 ## Self-assessment
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | 4 | Berhasil mengidentifikasi transisi ego *Korban* menuju *Pembelajar* lewat pembedahan batin. |
-| Objective & State | 4 | Kejelasan *state* emosi awal (marah) dipadamkan lewat negosiasi cerita internal. |
-| Repertoire, Language & AI | 4 | Bahasa *internal* dibedakan jelas dengan *external*, dibantu artefak mandiri (jurnal internal) sebelum bertindak. |
-| Response & Adaptation | 4 | Memberikan ruang jeda reflektif (*pause*) sebelum aksi konfrontasi. |
-| Agreement, Action & Relationship | 4 | *Internal agreement* tercapai tertulis, ditutup dengan GMeet diskusi kelompok. |
+| Dimensi | Skor | Evidence singkat |
+|---|---|---|
+| Person & Character | 4 | Fakta dibedakan dari initial story yang sebelumnya langsung memberikan penilaian terhadap karakter anggota tim |
+| Objective & State | 4 | Emosi dan kondisi tubuh dicatat dengan skala, sementara tujuan berubah dari mempertahankan asumsi menjadi mencari penyelesaian masalah |
+| Repertoire, Language & AI | 4 | Tiga narasi, yaitu korban, analitis, dan pertumbuhan, ditunjukkan serta penggunaan AI dijelaskan secara transparan |
+| Response & Adaptation | 4 | Alternative narratives membantu saya melihat situasi dari beberapa kemungkinan dan menentukan hal yang masih berada dalam kendali saya |
+| Agreement, Action & Relationship | 4 | Internal agreement menghasilkan tindakan nyata berupa percakapan personal, kesepakatan ulang, dan menjaga masalah agar tidak menjadi konflik kelompok |
 
-**Total:** 20 / 20
-
-::: {.assessor-only}
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
-:::
+**Total: 20/20**

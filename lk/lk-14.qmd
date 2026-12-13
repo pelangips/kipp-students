@@ -7,65 +7,65 @@ title: "Lembar Kerja Bab 14"
 
 Lembar kerja ini dirancang untuk memastikan bahwa integrasi Kecerdasan Buatan (AI) dalam komunikasi tetap menempatkan martabat manusia sebagai pusat. Sebagai arsitek komunikasi, Anda bertanggung jawab menjaga keaslian suara dan memelihara relasi, sementara AI berperan sebagai pendamping teknis. Gunakan instrumen ini sebagai arsitektur etis sebelum Anda memproses pesan apa pun melalui AI.
 
-* * *
+---
 
-## 1\. Identitas Pengguna dan Konteks Komunikasi
+## 1. Identitas Pengguna dan Konteks Komunikasi
 
 Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia (Source 1.7) untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.
 
--   **Nama Pengguna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
--   **Nama Pribadi (Target):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+-   **Nama Pengguna:** Pelangi
+-   **Nama Pribadi (Target):** Pengelola Gedung Kuliah (Inisial G)
 -   **Domain Komunikasi (Source 1.9):** (Pilih salah satu)
-    -   \[ \] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
-    -   \[ \] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
-    -   \[ \] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
-    -   \[ \] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
-    -   \[ \] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
+  -   [ ] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
+  -   [ ] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
+  -   [X] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+  -   [ ] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
+  -   [ ] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
 -   **Analisis Tiga Lapis Komunikasi:**
-    -   **Pribadi (Dignity & History):** Siapa target Anda sebagai manusia yang bernilai? Apa sejarah relasi atau janji sebelumnya (Source 3.5) yang harus tetap dihormati?
-    -   **Kepribadian (Trends):** Apa kecenderungan target (misal: analitis, ekspresif, atau reflektif) yang perlu Anda pertimbangkan dalam nada pesan?
-    -   **Peran Naratif Anda:** Tentukan peran Anda dalam situasi ini (misal: sebagai pemimpin tim yang tegas namun adil, atau sahabat yang mendengarkan tanpa menghakimi). _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
+  -   **Pribadi (Dignity & History):** Penerima pesan adalah pengelola gedung (inisial G) yang memegang tanggung jawab atas tata kelola fasilitas dan anggaran pemeliharaan gedung kuliah. Ini merupakan kontak tertulis pertama dari Pelangi kepada G. Selain G, pihak lain yang ikut terdampak adalah petugas pengisi galon yang martabatnya wajib dihormati agar tidak terbaca disalahkan dalam pesan.
+  -   **Kepribadian (Trends):** Berhati-hati terhadap tambahan beban anggaran, ketertiban fisik fasilitas gedung, serta risiko keluhan operasional (perkiraan berdasarkan posisi tanggung jawabnya, bukan penilaian karakter pribadi).
+  -   **Peran Naratif Anda:** Mahasiswa (Pelangi dari STI, kelas K-01) yang mengusulkan uji coba terbatas stiker QR secara sopan, objektif, dan jujur mengenai batas data awal, tanpa mendesak keputusan. _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
 
-* * *
+---
 
-## 2\. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
+## 2. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
 
 Gunakan matriks ini untuk menentukan batas kewenangan AI. Matriks ini merupakan sintesis dari standar etika dalam Lampiran E.4 dan E.5.
 
 | Warna/Tingkat Risiko | Kriteria/Konteks Situasi | Tindakan Eskalasi/Mitigasi |
 | --- | --- | --- |
 | Hijau (Risiko Rendah) | Tugas teknis, perbaikan tata bahasa, pengolahan format, atau simulasi ide awal yang bersifat administratif. | AI dapat digunakan secara luas. Wajib melakukan pemeriksaan mandiri terhadap hasil keluaran sebelum digunakan. |
-| Kuning (Risiko Sedang) | Komunikasi yang melibatkan interpretasi nilai, data sensitif, atau penyusunan draf pesan penting dalam domain profesional. | Wajib melakukan tinjauan manusia yang ketat terhadap bias, asumsi tersembunyi, dan ketepatan nada (Source E.6). |
-| Merah (Risiko Tinggi) | Permintaan maaf, konflik personal, keputusan nilai/etis, penilaian karakter manusia, atau situasi dengan risiko relasi yang tinggi. | DILARANG menggunakan AI dalam pengambilan keputusan atau penyusunan pesan. Komunikasi harus dilakukan secara manual dan autentik oleh manusia (Source E.4). |
+| Kuning (Risiko Sedang) | **Konteks Pesan Ini:** Komunikasi yang melibatkan interpretasi nilai, data sensitif (angka kekosongan unit yang berisiko menyalahkan petugas), dan penyusunan draf pesan izin pertama kepada pengelola gedung (G). | Wajib melakukan tinjauan manusia yang ketat terhadap bias, asumsi tersembunyi, dan ketepatan nada (Source E.6). |
+| Merah (Risiko Tinggi) | Permintaan maaf, konflik personal, penolakan keras dari G, ketersinggungan petugas, atau keputusan nilai/etis dengan risiko relasi tinggi. | DILARANG menggunakan AI dalam pengambilan keputusan atau penyusunan pesan lanjutan. Komunikasi harus dilakukan secara manual dan autentik oleh Pelangi (Source E.4). |
 
-* * *
+---
 
-## 3\. Instrumen II: Format Spesifikasi Kopilot Komunikasi
+## 3. Instrumen II: Format Spesifikasi Kopilot Komunikasi
 
 Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi.
 
--   **Memori Relasi & Shared History:** Sebutkan poin-poin penting dari sejarah relasi atau janji sebelumnya (Source 14.12) yang tidak diketahui AI namun harus tetap tercermin dalam pesan.
+-   **Memori Relasi & Shared History:** Ini adalah kontak tertulis pertama kepada pengelola gedung (G). Sebelumnya, persoalan kekosongan unit refill sempat dibahas dalam forum komunitas sehingga komitmen untuk melindungi petugas pengisi galon dari tuduhan dan tidak membebani anggaran gedung harus tercermin secara eksplisit dalam pesan.
 -   **Tujuan Transisi (TAIDA):** Perubahan keadaan apa yang diinginkan?
-    -   **Target:** Siapa person spesifik yang dihadapi?
-    -   **Attention:** Apakah masalah/peluang ini sudah dibuat relevan bagi mereka?
-    -   **Interest:** Apakah solusi yang ditawarkan sudah tampak layak/feasibel?
-    -   **Desire:** Apakah mereka sudah melihat manfaat atau nilai nyata bagi mereka?
-    -   **Action:** Apakah sudah ada kesepakatan langkah nyata yang jelas?
+  -   **Target:** Pengelola gedung kuliah (inisial G).
+  -   **Attention:** Menyampaikan fakta ringkas hasil pengecekan awal (9 pengecekan di 1 unit selama 3 hari, kosong 5 kali, termasuk pukul 12.00 di ketiga hari) secara netral tanpa menyimpulkan penyebab.
+  -   **Interest:** Menawarkan mekanisme pelaporan status berbasis stiker QR yang rapi, tanpa nama, tanpa biaya tambahan gedung, dan bersyarat pada ambang kecocokan data.
+  -   **Desire:** Menunjukkan bahwa sistem ini membantu keterbukaan informasi tata kelola sekaligus menjamin tidak menilai kinerja petugas.
+  -   **Action:** Meminta izin tertulis pemasangan stiker QR uji coba atau kesediaan meluangkan waktu 15 menit untuk penjelasan singkat (dengan ruang penuh bagi G untuk menolak atau menunda).
 -   **Peran AI (Pilih satu - Source 14.7):**
-    -   \[ \] Cermin (Refleksi diri) | \[ \] Pelatih (Latihan respons) | \[ \] Penerjemah (Alih ragam bahasa)
-    -   \[ \] Kopilot (Penyusun draf) | \[ \] Mediator (Pencari titik temu) | \[ \] Agen Terdelegasi (Tugas terbatas)
--   **Data Minimum:** Informasi apa yang diberikan ke AI? _(Peringatan: Dilarang memasukkan data pribadi atau rahasia tanpa dasar sah sesuai Source E.7)._
+  -   [ ] Cermin (Refleksi diri) | [ ] Pelatih (Latihan respons) | [ ] Penerjemah (Alih ragam bahasa)
+  -   [X] Kopilot (Penyusun draf) | [ ] Mediator (Pencari titik temu) | [ ] Agen Terdelegasi (Tugas terbatas)
+-   **Data Minimum:** Tujuan pesan, nada sopan dan netral, deskripsi sistem tanpa nama, serta tiga angka hasil pengecekan (9 pengecekan, 5 kosong, dan pukul 12.00 kosong di tiga hari pada satu unit). _Nama lengkap pihak lain, lokasi spesifik unit, kontak pribadi, dan transkrip percakapan tidak dimasukkan ke AI._
 -   **Kewenangan Keterlibatan AI:**
-    -   \[ \] Hanya membantu struktur/kerangka berpikir.
-    -   \[ \] Memperluas kosakata/repertoar bahasa.
-    -   \[ \] Menyusun draf sintesis pesan secara utuh.
--   **Larangan (Prohibitions):** AI dilarang menggunakan nada agresif, dilarang membuat janji palsu, dan dilarang memberikan penilaian karakter. _Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda (Source 14.14)._
--   **Mitigasi Risiko:** Langkah spesifik untuk memverifikasi halusinasi data atau bias AI.
--   **Tinjauan Manusia:** Mekanisme validasi akhir (misal: pembacaan ulang dengan empati) sebelum pesan dikirim.
+  -   [X] Hanya membantu struktur/kerangka berpikir.
+  -   [X] Memperluas kosakata/repertoar bahasa.
+  -   [ ] Menyusun draf sintesis pesan secara utuh.
+-   **Larangan (Prohibitions):** AI dilarang menggunakan nada agresif atau mendesak ("segera"), dilarang membuat janji palsu atau klaim manfaat yang belum terbukti (misalnya mengklaim sistem pasti mengurangi unit kosong), dilarang menyimpulkan penyebab unit kosong, dan dilarang menilai atau menyarankan penambahan beban kerja petugas. _Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Pelangi (Source 14.14)._
+-   **Mitigasi Risiko:** Mencocokkan kembali setiap angka pada keluaran AI dengan catatan pengecekan lapangan, menghapus klaim manfaat yang belum terbukti, menghapus saran terkait jadwal petugas, serta membaca ulang draf dari sudut pandang G dan petugas untuk memastikan tidak ada kalimat yang terbaca sebagai tuduhan.
+-   **Tinjauan Manusia:** Pelangi melakukan lima revisi manual terhadap saran struktur/kosakata AI (menghapus klaim pengurangan unit kosong, menghapus saran untuk petugas, mengganti penutup "segera" menjadi tawaran 15 menit dan kesediaan menunggu, menambahkan janji perlindungan petugas serta laporan terbuka, dan menambahkan syarat bahwa stiker hanya dipasang setelah uji kecocokan memenuhi ambang batas) sebelum pesan siap dikirim setelah review pilot.
 
-* * *
+---
 
-## 4\. Panduan Operasional: Prompt Berpusat pada Manusia
+## 4. Panduan Operasional: Prompt Berpusat pada Manusia
 
 Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinteraksi dengan AI:
 
@@ -74,22 +74,22 @@ Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinterak
 -   **Fokus pada Penciptaan Nilai.** Instruksikan AI untuk mencari solusi yang menguntungkan kedua pihak, bukan strategi untuk memenangkan argumen secara sepihak.
 -   **Jangan mendelegasikan empati.** AI bisa mensimulasikan kata-kata empati, namun kehadiran batiniah hanya bisa diberikan oleh Anda sebagai manusia.
 
-* * *
+---
 
-## 5\. Daftar Periksa Etika (The Final Gate)
+## 5. Daftar Periksa Etika (The Final Gate)
 
 Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
 
--   \[ \] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
--   \[ \] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
--   \[ \] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
--   \[ \] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
--   \[ \] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
+-   [X] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
+-   [X] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
+-   [X] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
+-   [X] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
+-   [X] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
 
-* * *
+---
 
-## 6\. Pernyataan Transparansi (Sesuai Lampiran E.7)
+## 6. Pernyataan Transparansi (Sesuai Lampiran E.7)
 
 Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:
 
-_"Draf pesan ini disusun dengan bantuan AI sebagai \[Sebutkan Peran AI, misal: pelatih/penerjemah\], namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada \[Nama Pengguna\]."_
+_"Draf pesan ini disusun dengan bantuan AI sebagai kopilot (penyusun struktur dan pilihan kosakata), namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Pelangi."_

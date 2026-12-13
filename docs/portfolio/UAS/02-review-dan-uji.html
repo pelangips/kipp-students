@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -268,8 +268,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-dan-deklarasi-ai" id="toc-sumber-dan-deklarasi-ai" class="nav-link active" data-scroll-target="#sumber-dan-deklarasi-ai">Sumber dan deklarasi AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +300,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> P-P01 (06.03.01) — <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd">artefak dan dokumentasi pengujian</a>, <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/30">PR #30</a>.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -312,22 +312,37 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review lintas tim, 6 Desember 2026</td>
+<td>Aqila Zahra Athaya (Tim 12) memberikan <em>Request changes</em> pada commit <code>b6d2225</code>: tanggal uji tidak konsisten; deklarasi pencarian literatur tidak didukung dokumentasi; penghitungan klarifikasi V3 berbeda antarversi; bukti uji pengguna eksternal belum tercantum.</td>
+<td>Tanggal uji P-P01 diseragamkan menjadi 4 Desember 2026; klaim pencarian literatur dihapus; klarifikasi dihitung per butir bernomor/bullet dan V3 dinilai ulang; hasil uji U01–U02 ditambahkan. Reviewer memberikan approval pada 6 Desember.</td>
+<td>Aqila (review); Pelangi (revisi dan tanggapan). <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/30">Percakapan PR</a>, <a href="https://github.com/azral1962/kipp-triune-academic-commons/commit/0d212c4">commit revisi</a>.</td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Uji pengguna di luar tim, 4 Desember 2026</td>
+<td>U01 dan U02 mencoba prompt v0.2 dengan masalah akademik pribadi. U01 merasa terbantu mengidentifikasi akar penyebab dan tertarik pada tanggapan AI. U02 merasa terbantu mengidentifikasi akar penyebab saat kewalahan menghadapi tugas menjelang UAS.</td>
+<td>Umpan balik kualitatif didokumentasikan pada bagian peer review, uji pengguna, dan refleksi. Tidak ada klaim peningkatan kemampuan terukur karena durasi dan transkrip tidak tersedia.</td>
+<td>U01 dan U02 (anonim); Pelangi (dokumentasi). <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd">P-P01</a>.</td>
+</tr>
+<tr class="odd">
+<td>Uji skenario internal, 4 Desember 2026</td>
+<td>T1–T3 diuji menggunakan Claude Sonnet 5.5, dengan masukan sama untuk kedua versi dan satu kali pengujian per pasangan versi-skenario. v0.1 lulus penuh 0/3; v0.2 lulus penuh 2/3.</td>
+<td>v0.2 memperjelas M1–M3, aturan berhenti, batas klarifikasi, label [F]/[A]/[H], batas panjang dan rujukan pihak berwenang. T1 masih sekitar 370 kata dan label belum menyeluruh.</td>
+<td>Tim 11 (uji internal); Pelangi (penilaian dan dokumentasi). <a href="https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/03-ai-prompts/06-03-01-p-p01.qmd">Hasil pengujian</a>.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-dan-deklarasi-ai" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-dan-deklarasi-ai">Sumber dan deklarasi AI</h2>
+<ul>
+<li><strong>Sumber yang diperiksa:</strong> K-P01 untuk kriteria problem statement; masukan T1–T3 dan keluaran asli model untuk penilaian V1–V6; catatan umpan balik U01–U02; serta komentar reviewer pada PR #30. P-P01 tidak mencantumkan pencarian literatur sebagai penggunaan AI setelah revisi.</li>
+<li><strong>Alat dan tujuan:</strong> AI generatif membantu menyusun draf prompt, skenario, dan draf penilaian. Claude Sonnet 5.5 digunakan untuk pengujian pada 4 Desember 2026. ChatGPT membantu penyusunan draf dokumentasi UAS ini.</li>
+<li><strong>Keluaran yang dipakai/ditolak:</strong> draf digunakan setelah diperiksa. Keluaran asli uji dipertahankan sebagai bukti, termasuk keluaran yang gagal; analisis yang melanjutkan asumsi tanpa masukan cukup tidak dianggap sebagai keluaran yang layak digunakan.</li>
+<li><strong>Pemeriksaan manusia:</strong> penanggung jawab Prompt mencocokkan penilaian dengan masukan dan keluaran asli, serta memeriksa ulang V3 setelah review. Dokumentasi UAS ini perlu diperiksa kembali oleh saya sebelum dikumpulkan.</li>
+<li><strong>Privasi dan keterbatasan:</strong> identitas pengguna, nilai dan nama mata kuliah tidak dipublikasikan. Uji hanya melibatkan satu model, tiga skenario dengan satu kali pengulangan per versi-skenario, dan dua pengguna eksternal. Tidak ada baseline tanpa prompt khusus; v0.1 menjadi pembanding. Hasil tidak membuktikan efektivitas umum.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +749,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Pelangi Putri Sanyoto</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

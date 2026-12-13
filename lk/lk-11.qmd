@@ -9,15 +9,15 @@ title: "Lembar Kerja Bab 11"
 ---
 
 ## 👥 Identitas Simulasi & Kelompok
-* **Nama Projek/Skenario Kasus:** [Contoh: Modernisasi Sistem Layanan Kantin Kampus]
-* **Nama Kelompok / Kelas:** ________________________ / __________
-* **Anggota Kelompok & Peran yang Dimainkan:**
-  1. ________________________ (Peran: Fasilitator / Moderator Meja Bundar)
-  2. ________________________ (Peran: Pemangku Kepentingan A - ________________________)
-  3. ________________________ (Peran: Pemangku Kepentingan B - ________________________)
-  4. ________________________ (Peran: Pemangku Kepentingan C - ________________________)
-  5. ________________________ (Peran: Pemangku Kepentingan D - ________________________)
-  6. ________________________ (Peran: Pemangku Kepentingan E - ________________________)
+- **Nama Projek/Skenario Kasus:** Perluasan Pilot Pelaporan Status Unit Refill Air Minum (Izin Pemasangan Stiker QR & Aturan Data Laporan)
+- **Nama Kelompok / Kelas:** Kelompok 4 / K-01
+- **Anggota Kelompok & Peran yang Dimainkan:**
+  1. Pelangi (Peran: Fasilitator / Moderator Meja Bundar)
+  2. Raka (Peran: Pemangku Kepentingan A - Mahasiswa Pengguna Refill)
+  3. Pak Budi (Peran: Pemangku Kepentingan B - Petugas Pengisi Galon)
+  4. Mas Dimas (Peran: Pemangku Kepentingan C - Teknisi Pemeliharaan)
+  5. Bapak G (Peran: Pemangku Kepentingan D - Kepala Sarana Prasarana / Pengelola Gedung)
+  6. Ibu Sari (Peran: Pemangku Kepentingan E - Pedagang Air Kemasan)
 
 ---
 
@@ -35,18 +35,18 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 
 | Pemangku Kepentingan | 🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan) | 🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata) | ⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan) | 💎 NILAI (Mengapa masa depan ini berharga bagi perannya?) | 📈 Keadaan TAIDA Awal (T / A / I / D / A)* |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **A: Pengguna** *(Contoh: Mahasiswa)* | "Semua pemesanan harus digital, cepat, dan ada diskon promo lewat aplikasi." | Kecepatan antrean pada jam makan siang; kepastian mendapatkan porsi makanan. | Uang saku harian terbatas; kuota internet tidak stabil di area kantin bawah. | Kepastian waktu agar tidak terlambat masuk kuliah berikutnya. | **Interest (I)** *(Sangat tertarik solusi digital tapi belum berkomitmen)* |
-| **B: Pelaksana** *(Contoh: Pemilik Warung)* | "Tetap pakai sistem tunai biasa. Jangan pakai sistem baru yang bikin pusing." | Beban kerja harian tetap terkendali; tidak kehilangan pelanggan karena gaptek. | Harus memasak sekaligus melayani kasir; modal harian harus cair tunai hari itu juga. | Ketenangan kerja dan kelangsungan pendapatan harian warung. | **Attention (A)** *(Sadar antrean adalah masalah, tapi skeptis pada solusi digital)* |
-| **C: Tim Teknis** *(Contoh: Developer Sistem)* | "Aplikasi harus rilis penuh minggu depan dengan database terpusat." | Sistem berjalan andal, tanpa bug, dan arsitektur data aman terkendali. | Waktu pengembangan sangat mepet; keterbatasan server lokal kampus. | Reputasi profesional dan keandalan sistem yang mereka rancang. | **Desire (D)** *(Sangat ingin sistem segera dipakai penuh)* |
-| **D: Pengelola** *(Contoh: Manajemen Kampus)* | "Sistem baru wajib memotong biaya sewa kantin 5% sebagai retribusi." | Laporan keuangan kantin transparan dan akuntabel; ketertiban area kampus terjaga. | Terikat aturan birokrasi kampus; harus menjaga stabilitas sosial kantin. | Transparansi tata kelola dan reputasi kampus yang modern. | **Attention (A)** *(Sadar perlunya efisiensi, tapi hati-hati pada gejolak sosial)* |
-| **E: Pihak Terdampak** *(Contoh: Kasir Manual)* | "Batalkan sistem otomatisasi pemesanan." | Keamanan pekerjaan; rasa dihargai oleh lingkungan tempat bekerja selama bertahun-tahun. | Kurang memiliki keahlian teknis komputerisasi; usia produktif terbatas. | Jaminan mata pencaharian untuk menghidupi keluarga. | **Target (T)** *(Defensif; merasa terancam dan tidak dilibatkan sejak awal)* |
+| **A: Pengguna** *(Mahasiswa pengguna refill)* | "Pasang QR di semua unit mulai minggu depan." | Tahu unit terdekat yang berisi, tanpa data pribadi dan tanpa melapor setiap hari. | Dapat berpartisipasi atau menolak; hanya punya waktu beberapa detik saat mengisi botol. | Efisiensi waktu jeda kuliah dan kepastian akses air minum. | **Desire (D)** *(Sangat menginginkan stiker segera dipasang)* |
+| **B: Pelaksana** *(Petugas pengisi galon)* | "Tidak perlu ada rekap." | Tidak disalahkan atas unit kosong karena jadwal isi ulang bukan ia yang menentukan. | Menjalankan pengisian sesuai jadwal pihak lain; tenaga pengangkatan galon terbatas. | Rasa aman bekerja dan terjaganya martabat profesi dari tuduhan sepihak. | **Attention (A)** *(Sadar masalah antrean/kosong, tapi waspada pada rekap)* |
+| **C: Tim Teknis** *(Teknisi pemeliharaan)* | "Kerusakan lewat kanal resmi kami." | Laporan rusak lengkap dan terkumpul dalam satu jalur, bukan pesan berceceran. | Pemegang *technical clearance* kerusakan; jumlah personel teknisi terbatas. | Keteraturan alur kerja perbaikan dan efisiensi penanganan tiket rusak. | **Target (T)** *(Belum terlibat langsung dan menolak jalur tidak resmi)* |
+| **D: Pengelola** *(Kepala sarana prasarana)* | "Tidak ada stiker tanpa izin tertulis." | Fasilitas tetap rapi dan data aman tanpa menambah beban tanggung jawab baru. | Pemegang otoritas izin pemasangan; terikat aturan tata kelola dan anggaran. | Akuntabilitas tata kelola fasilitas gedung dan keamanan informasi. | **Target (T)** *(Berhati-hati terhadap aturan dan risiko operasional)* |
+| **E: Pihak Terdampak** *(Pedagang air kemasan)* | "Jangan promosikan refill sebagai pengganti air kemasan." | Penjualan harian tidak turun dan tidak merasa dijadikan lawan oleh kampanye refill. | Tidak memiliki *authority* atas unit refill; bergantung pada omzet harian. | Keberlangsungan mata pencaharian harian dan hubungan baik di kampus. | **Target (T)** *(Defensif; khawatir kehilangan pembeli)* |
 
 *\*Keterangan Keadaan TAIDA Awal:*
-* **Target (T):** Belum tahu atau menolak berkomunikasi.
-* **Attention (A):** Sadar ada masalah tetapi belum tentu tertarik dengan solusi Anda.
-* **Interest (I):** Tertarik dengan gagasan solusi, tetapi belum melihat hubungan nyata dengan bebannya.
-* **Desire (D):** Sangat menginginkan masa depan yang ditawarkan, tetapi masih khawatir akan risiko/biaya.
-* **Action (A):** Sudah siap berkomitmen mengambil tindakan nyata bersama.
+- **Target (T):** Belum tahu atau menolak berkomunikasi.
+- **Attention (A):** Sadar ada masalah tetapi belum tentu tertarik dengan solusi Anda.
+- **Interest (I):** Tertarik dengan gagasan solusi, tetapi belum melihat hubungan nyata dengan bebannya.
+- **Desire (D):** Sangat menginginkan masa depan yang ditawarkan, tetapi masih khawatir akan risiko/biaya.
+- **Action (A):** Sudah siap berkomitmen mengambil tindakan nyata bersama.
 
 ---
 
@@ -59,10 +59,9 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 3. *"Adakah kekhawatiran mengenai risiko, biaya, atau usaha ekstra yang belum sempat Anda suarakan kepada kami?"*
 
 ### **Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):**
-* **Temuan pada Pemilik Warung:** Keberatan mereka bukan pada digitalisasinya, melainkan ketakutan jika uang hasil penjualan ditahan sistem selama berminggu-minggu, padahal mereka butuh modal tunai setiap pagi untuk membeli bahan masakan segar di pasar.
-* **Temuan pada Kasir Manual:** Ketakutan batin terdalam mereka adalah di-PHK (kehilangan pekerjaan) akibat digantikan oleh mesin otomatis, bukan karena mereka menolak teknologi.
-* **Temuan lainnya:** __________________________________________________________________________________________
-  __________________________________________________________________________________________
+- **Temuan pada Petugas Pengisi Galon:** Keberatan beliau bukan pada adanya sistem pelaporan, melainkan ketakutan bahwa rekap per jam akan dipakai sebagai alat penilaian kinerja untuk menyalahkan beliau seolah terlambat mengisi, padahal jadwal pengisian ditetapkan oleh pihak lain. Jika rekap tidak mencantumkan nama petugas, beliau dapat menerimanya.
+- **Temuan pada Pedagang Air Kemasan:** Kekhawatiran terdalam beliau bukan pada keberadaan unit refill, melainkan pada tulisan di stiker QR yang berpotensi membandingkan refill dengan air kemasan sehingga memengaruhi penjualan hariannya.
+- **Temuan lainnya (Teknisi Pemeliharaan & Kepala Sarana Prasarana):** Teknisi bersedia menangani laporan kerusakan asalkan dirangkum mingguan ke kanal resmi mereka (bukan laporan satuan), sedangkan Kepala Sarpras bersedia membuka opsi uji coba 3 unit selama 2 minggu secara bersyarat apabila hasil Tahap 1 memenuhi ambang kecocokan minimal 7 dari 9 pengecekan dan disertai izin tertulis dengan hak mencabut.
 
 ---
 
@@ -70,15 +69,14 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 *Petunjuk: Di tahap ini, seluruh anggota kelompok dilarang keras mengkritik, memotong, atau menilai kelayakan ide yang masuk. Tuliskan sebanyak mungkin alternatif solusi kreatif yang mampu mempertemukan kepentingan-kepentingan yang tampaknya bertolak belakang di atas.*
 
 ### **Kotak Pasir Ide (Ideation Sandbox)**
-* **Ide Alternatif 1 (Menjembatani Pemilik Warung & Mahasiswa):** 
-  Sistem pembayaran digital dikonfigurasi agar melakukan transfer otomatis (*auto-settlement*) langsung ke rekening pemilik warung setiap pukul 17.00 WIB, sehingga mereka tetap memiliki modal tunai untuk pasar esok pagi.
-* **Ide Alternatif 2 (Menjembatani Kasir Manual & Otomatisasi):**
-  Kasir manual tidak diberhentikan, melainkan dialihfungsikan menjadi *Duta Layanan Kantin* yang bertugas memandu mahasiswa senior atau tamu yang belum terbiasa menggunakan aplikasi mandiri, sekaligus mengelola titik bantuan fisik (*helpdesk*).
-* **Ide Alternatif 3 (Menjembatani Developer & Keterbatasan Server):**
-  Rilis sistem dilakukan secara bertahap (*phased roll-out*). Minggu pertama diuji coba hanya pada 2 warung makan terbesar, sembari tim teknis menstabilkan server sebelum diterapkan ke seluruh kantin kampus.
-* **Ide Alternatif 4 (Tulis Ide Orisinal Kelompok Anda):**
-  __________________________________________________________________________________________
-  __________________________________________________________________________________________
+- **Ide Alternatif 1 (Menjembatani Petugas Pengisi Galon & Mahasiswa):** 
+  Rekap laporan hanya dicatat per unit dan per jam tanpa menyebut nama petugas. Selain itu, tabel status terbuka untuk mahasiswa hanya menampilkan status terakhir dan jam laporan, sedangkan rekap harian hanya dapat diakses oleh petugas dan pengelola.
+- **Ide Alternatif 2 (Menjembatani Pedagang Air Kemasan & Mahasiswa):**
+  Teks pada stiker QR dibuat sepenuhnya netral (hanya berisi petunjuk memilih status: Ada air, Kosong, atau Rusak) tanpa kalimat promosi atau perbandingan apa pun dengan air kemasan.
+- **Ide Alternatif 3 (Menjembatani Teknisi Pemeliharaan & Pengguna):**
+  Laporan kerusakan dari pengguna tidak diteruskan satu per satu ke teknisi, melainkan dikumpulkan oleh fasilitator dan dirangkum secara mingguan ke kanal resmi pemeliharaan.
+- **Ide Alternatif 4 (Menjembatani Kepala Sarpras & Mahasiswa — Uji Coba Bersyarat):**
+  Tahap 2 berupa pemasangan stiker kecil di 3 unit selama 2 minggu hanya dijalankan apabila laporan uji coba Tahap 1 (QR lewat pesan selama 3 hari) cocok dengan pengecekan langsung fasilitator minimal 7 dari 9 kali, disertai izin tertulis dengan hak mencabut sewaktu-waktu.
 
 ---
 
@@ -89,11 +87,11 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 
 | SIAPA (Penanggung Jawab Utama) | MELAKUKAN APA (Tindakan Spesifik & Jelas) | KAPAN (Tenggat Waktu Konkret) | PRASYARAT & SYARAT (Sumber daya/kondisi yang harus ada) | UKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A (Mahasiswa)** | Melakukan kampanye sosialisasi penggunaan aplikasi mandiri di kalangan mahasiswa. | Minggu ke-12 s.d. Minggu ke-13 | Disediakan materi infografis siap sebar oleh tim teknis. | 80% mahasiswa aktif mengetahui tata cara memesan lewat aplikasi. |
-| **Pihak B (Pemilik Warung)** | Memasang QR-Code pembayaran di meja saji dan mengikuti pelatihan operasional 1 jam. | Hari Jumat, Minggu ke-12 | Didampingi oleh asisten mahasiswa saat transaksi pertama. | Berhasil melayani 5 transaksi digital berturut-turut tanpa kendala. |
-| **Pihak C (Tim Teknis)** | Mengonfigurasi modul transfer harian otomatis (*auto-disbursement*) pukul 17.00 WIB. | Hari Rabu, Minggu ke-12 | Rekening bank seluruh pemilik warung telah terverifikasi. | Transfer uji coba senilai Rp10.000 sukses mendarat di rekening semua warung. |
-| **Pihak D (Manajemen)** | Menerbitkan surat keputusan pengalihan peran kasir manual menjadi Duta Layanan Kantin. | Hari Senin, Minggu ke-12 | Draf peran baru telah disetujui oleh perwakilan staf kantin. | Dokumen keputusan ditandatangani oleh Rektorat/Dekanat. |
-| **Pihak E (Staf/Kasir)** | Mengikuti pelatihan kepanduan sistem dan mengelola meja bantuan fisik (*helpdesk*). | Hari Sabtu, Minggu ke-12 | Disediakan modul panduan bergambar yang sederhana oleh tim teknis. | Kasir siap bertugas di pos bantuan fisik sejak hari pertama peluncuran. |
+| **Pihak A (Mahasiswa Pengguna)** | Melakukan pelaporan status unit (Ada air, Kosong, Rusak) lewat pemindaian stiker QR tanpa mencantumkan nama. | Selama 2 minggu masa pilot Tahap 2 | Stiker QR netral sudah terpasang resmi pada 3 unit uji coba. | Laporan status masuk secara anonim dan cocok minimal 7/9 dengan pengecekan langsung. |
+| **Pihak B (Petugas Pengisi Galon)** | Memeriksa dan menyetujui format rekap per unit dan per jam tanpa nama sebelum sistem diaktifkan. | Sebelum pemasangan stiker QR Tahap 2 | Draf tampilan rekap tanpa nama telah disiapkan oleh fasilitator (Pelangi). | Petugas mengonfirmasi bahwa rekap tidak mencantumkan nama maupun menilai kinerja individu. |
+| **Pihak C (Teknisi Pemeliharaan)** | Menerima dan menindaklanjuti rangkuman laporan kerusakan unit melalui kanal resmi pemeliharaan. | Setiap hari Jumat pukul 15.00 WIB selama masa pilot | Fasilitator mengirimkan rangkuman laporan kerusakan dalam satu pesan mingguan. | Tiket kerusakan tercatat resmi di kanal teknisi tanpa adanya laporan satuan yang berceceran. |
+| **Pihak D (Kepala Sarana Prasarana)** | Menerbitkan surat izin tertulis pemasangan stiker QR kecil di 3 unit dengan hak mencabut izin. | Setelah hasil Tahap 1 memenuhi ambang batas (sebelum Tahap 2) | Hasil uji Tahap 1 cocok dengan pengecekan fasilitator minimal 7 dari 9 kali. | Surat izin tertulis ditandatangani dan diterima oleh fasilitator. |
+| **Pihak E (Pedagang Air Kemasan)** | Meninjau draf teks stiker QR netral sebelum dicetak dan mencatat perkembangan penjualan harian selama pilot. | Sebelum pencetakan stiker & selama 2 minggu Tahap 2 | Draf teks stiker tanpa perbandingan air kemasan ditunjukkan oleh fasilitator. | Pedagang menyetujui teks stiker dan catatan penjualan tersedia untuk bahan evaluasi akhir. |
 
 ---
 
@@ -101,16 +99,12 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 *Petunjuk: Negosiasi yang bertanggung jawab dan ksatria diukur melalui dua jalur yang seimbang. Setiap anggota kelompok memberikan penilaian mandiri (Skala 1 - 5) setelah simulasi berakhir.*
 
 ### **1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)**
-*   **Skor Kelompok (1 s.d. 5):** _____ / 5
-*   *Bukti Nyata:* Apakah kesepakatan yang tertulis di Bagian 4 benar-benar operasional, realistis, dan menyelesaikan masalah nyata di lapangan secara objektif? Jelaskan buktinya:
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+-   **Skor Kelompok (1 s.d. 5):** 4 / 5
+-   *Bukti Nyata:* Kelima pihak menyepakati Opsi 2 (pilot stiker kecil di 3 unit selama 2 minggu) dengan 4 syarat operasional yang terukur: rekap tanpa nama petugas, rangkuman kerusakan mingguan ke kanal teknisi, teks stiker netral, dan izin tertulis pengelola dengan ambang kecocokan Tahap 1 minimal 7 dari 9. Dua ketidaksepakatan spesifik (*specific disagreement*) tetap dicatat secara jujur tanpa dipaksakan.
 
 ### **2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)**
-*   **Skor Kelompok (1 s.d. 5):** _____ / 5
-*   *Bukti Nyata:* Apakah ada pihak yang merasa terancam, terpaksa, atau dibungkam suaranya selama perundingan? Bagaimana fasilitator memastikan pihak yang paling sunyi tetap memiliki ruang aman untuk menyuarakan pendapat? Jelaskan buktinya:
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+-   **Skor Kelompok (1 s.d. 5):** 5 / 5
+-   *Bukti Nyata:* Tidak ada pihak yang dipaksa menyetujui satu paket utuh. Fasilitator memisahkan hal yang sudah disepakati dari ketidaksepakatan yang masih ada, menyapa pedagang air kemasan secara langsung dengan pertanyaan terbuka hingga suaranya terdengar, serta menambahkan catatan kekhawatiran penjualan pedagang ke dalam ringkasan keputusan sesuai permintaannya.
 
 ---
 
@@ -119,9 +113,9 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 > *"Komunikasi profesional yang bertanggung jawab adalah komunikasi lingkar tertutup yang menghargai kebebasan memilih orang lain tanpa manipulasi. Refleksikan bagaimana Anda membaca kejutan di lapangan, menangkap makna nonverbal dari pihak-pihak yang defensif, serta bagaimana Anda mengelola ego kelompok agar tidak terjebak dalam perangkap debat kusir."*
 >
 > **Tuliskan refleksi Anda di bawah ini:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+>
+> Memimpin simulasi meja bundar dengan lima pemangku kepentingan memberi saya pelajaran langsung bahwa ketegangan di awal rapat sering kali bersumber dari posisi permukaan yang menutupi ketakutan nyata. Pada menit-menit awal, suasana sempat kaku karena setiap peran membawa tuntutan yang tampak saling mengunci: mahasiswa menginginkan QR dipasang di semua unit segera, pengelola menolak stiker tanpa izin tertulis, dan petugas pengisi galon menolak adanya rekap sama sekali.
+>
+> Kejutan penting terjadi ketika saya menggali alasan di balik penolakan petugas. Awalnya saya sempat terburu-buru menawarkan solusi "rekap tanpa nama" pada menit keenam sebelum kepentingan beliau selesai digali—sebuah hal yang juga dicatat oleh observer. Menyadari itu, saya berhenti menawarkan solusi, menarik napas, dan kembali mengajukan pertanyaan terbuka tentang apa yang paling beliau khawatirkan. Dari sanalah terungkap bahwa beliau tidak menentukan jadwal pengisian, sehingga takut rekap per jam akan dipakai untuk menyalahkan dirinya. Begitu pula dengan pedagang air kemasan yang awalnya diam; setelah saya menyapanya secara langsung dengan pertanyaan terbuka, barulah terlihat bahwa keberatannya bukan pada unit refill, melainkan pada potensi kalimat stiker yang membandingkan refill dengan dagangannya.
+>
+> Untuk mencegah debat kusir, saya menahan dorongan mengambil suara mayoritas dan memilih memisahkan hal yang sudah disepakati dari dua ketidaksepakatan spesifik (*specific disagreement*), yakni akses tabel rekap harian terbuka dan kekhawatiran penurunan penjualan pedagang yang belum memiliki data. Dengan mencatat keberatan tersebut secara jujur sebagai bahan pengamatan Tahap 2 serta menetapkan ambang validasi 7 dari 9 sebelum stiker dipasang, seluruh pihak merasa martabat dan batas wewenangnya dihormati tanpa ada yang dimanipulasi.

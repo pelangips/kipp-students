@@ -1,9 +1,9 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Selesai"
+self_score: "17/20"
+assessor_score: "Belum dinilai"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
@@ -18,8 +18,73 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting.** Kamis, 3 Desember 2026, di kelas K-01. Saya menguji empat format (pitch 30 detik, penjelasan 3 menit, ringkasan tertulis, dan poster) kepada rekan dari kelompok lain yang berperan sebagai public umum.
+
+**Persons dan relationship.** Public yang saya tuju adalah mahasiswa pengguna unit refill di gedung kuliah, yang tidak mengenal sistem pelaporan ini dan hanya punya beberapa detik saat mengisi botol. Pengujinya rekan dari kelompok lain (inisial R) tanpa relasi dekat dengan proyek. Pengelola gedung dan petugas pengisi galon adalah pihak yang ikut terdampak oleh cara saya menyebut data, sehingga saya menulis dengan mempertimbangkan mereka juga, walaupun mereka tidak hadir.
+
+**Objective dan initial state.** Objective saya, setelah melihat poster atau mendengar pitch, pembaca mau mencoba melapor status unit sekali lewat QR dan memahami bahwa datanya masih awal. State awal, mahasiswa tahu unit kadang kosong tetapi belum ada tempat melapor, dan banyak yang berspekulasi tentang penyebabnya. Data saya sendiri menunjukkan unit kosong lima dari sembilan pengecekan di satu unit selama tiga hari, dengan pukul 12.00 kosong di ketiga hari.
+
+## Evidence
+
+**Core meaning yang dijaga.** Pertama, melapor cukup satu ketukan dan tanpa nama. Kedua, data awal baru dari satu unit selama tiga hari, dan penyebab unit kosong belum diketahui. Ketiga, sistem hanya diperluas jika laporan cocok dengan pengecekan langsung dan pengelola memberi izin tertulis.
+
+**Public character, target, dan objective.** Mahasiswa pengguna unit refill, non teknis, membaca sambil berdiri di dekat unit. Target saya adalah tindakan kecil dan jujur, yaitu mencoba melapor sekali, bukan percaya bahwa sistem ini sudah terbukti.
+
+**TAIDA map.**
+
+| Tahap | Isi pada artefak publik |
+| :--- | :--- |
+| Target | Mahasiswa pengguna unit refill, non teknis |
+| Attention | Pitch membuka dengan pengalaman umum, yaitu mengisi botol lalu airnya kosong, dan satu angka dari pengecekan saya (lima dari sembilan) |
+| Interest | Satu ketukan lewat QR, dibandingkan dengan papan Ada/Habis di warung, tanpa nama dan tanpa menuduh siapa pun |
+| Desire | Tahu kapan unit kosong dan membuat pola kosongnya terlihat, supaya pembicaraan memakai data bukan tebakan |
+| Action | Mencoba melapor sekali kalau stikernya sudah terpasang |
+
+**Public artifact.** Empat format dikerjakan di Lembar Kerja Bab 13, yaitu pitch 30 detik (44 kata), penjelasan 3 menit, ringkasan sekitar 190 kata berbentuk usulan, dan poster dengan alt text. Sumber evidence adalah catatan pengecekan saya (sembilan pengecekan, tiga hari, satu unit) dan rancangan sistem dari minggu-minggu sebelumnya.
+
+**Context-collapse dan reputation check.** Poster bisa difoto lalu dibagikan ke grup chat tanpa konteks. Risikonya ada dua. Pertama, "lima dari sembilan kosong" dibaca sebagai "unit selalu kosong". Kedua, angka itu dibaca sebagai tuduhan pada petugas atau pada kegiatan mahasiswa tertentu. Karena itu penyebut dan batas datanya ("satu unit, tiga hari, sembilan pengecekan") ada di dalam visual utama, bukan di catatan kaki, dan poster memuat kalimat bahwa sistem tidak menuduh kelompok mana pun. Poster tidak memuat nama orang, nama petugas, atau lokasi unit yang bisa menunjuk pihak tertentu.
+
+**Response dan correction.** Dalam uji coba, pengamat sempat bertanya apakah berarti petugas lalai mengisi. Saya menjawab bahwa datanya hanya menunjukkan kapan unit kosong, bukan penyebabnya, dan belum ada bukti tentang jadwal atau pemakaian. Dari sini saya memindahkan kalimat "belum diketahui penyebabnya" ke dekat grafik. Bila nanti ada versi yang beredar tanpa batas data, correction saya adalah menempelkan versi poster yang benar dengan satu kalimat koreksi, bukan menghapus diam-diam.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Public adalah mahasiswa yang sedang terburu-buru dan tidak tahu detail teknis. Saya menjaga sikap yang tidak menggurui dan tidak menuduh, karena pihak yang terdampak (petugas, pengelola, kegiatan mahasiswa) bisa ikut membaca. |
+| Objective & state | Objective-nya satu tindakan kecil, yaitu mencoba melapor sekali. State awalnya mahasiswa tahu masalahnya tetapi tidak tahu ada atau tidak sistem untuk melapor, dan memakai tebakan tentang penyebabnya. |
+| Repertoire & language | Empat format dengan fungsi berbeda. Pitch memakai pengalaman dan satu angka, penjelasan 3 menit memakai analogi papan Ada/Habis, ringkasan memakai kalimat aktif dan bukti, dan poster memakai alur tiga langkah dengan alt text. Lima jargon (crowdsourced, timestamp, stale, validasi 7 dari 9) diterjemahkan ke bahasa umum. |
+| Response & adaptation | Pengamat tidak bisa membedakan manfaat QR dari papan biasa dan membaca keterbatasan data sebagai catatan kecil. Saya menambah satu kalimat pembeda pada analogi dan memindahkan batas data ke dekat grafik. |
+| Agreement/action | Pengamat bersedia mencoba melapor sekali kalau stikernya sudah ada. Ini belum bukti perilaku nyata karena stiker belum terpasang di semua unit, dan saya tidak mengklaim hasil pilot. |
+| Relationship outcome | Pengamat tidak merasa dipaksa, dan tidak menyimpulkan bahwa petugas atau kegiatan tertentu bersalah. Relasi dengan pihak yang terdampak terjaga karena tidak ada nama dan tidak ada kesimpulan penyebab. |
+
+## Penggunaan AI
+
+AI digunakan, dengan rincian berikut.
+
+- **Alat dan peran.** Claude membantu menyederhanakan penjelasan, menyarankan analogi, dan memeriksa apakah ringkasan mengubah makna inti.
+- **Prompt penting.** "Sederhanakan penjelasan ini untuk mahasiswa non teknis tanpa mengubah angka dan tanpa menyiratkan penyebab unit kosong."
+- **Output yang digunakan, diubah, atau ditolak.** Analogi papan Ada/Habis dipakai. Kalimat pembuka pitch saya ubah agar memakai pengalaman nyata dan satu angka. Saya menolak slogan bernada menakut-nakuti dan klaim bahwa sistem akan mengurangi unit kosong, karena belum ada bukti.
+- **Pemeriksaan accuracy, privacy, dan authority.** Setiap angka saya cek ke catatan pengecekan saya (sembilan kali, lima kosong, pukul 12.00 kosong di tiga hari). Saya tidak memasukkan nama orang ke AI. Authority, saya tidak membiarkan AI menyatakan bahwa izin pengelola sudah ada, karena izin itu belum saya miliki.
+- **Yang tetap saya pelajari sebagai manusia.** Memutuskan di mana batas data harus ditaruh dalam visual, dan menilai kapan sebuah analogi membantu atau malah menyesatkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima.** Pengamat menilai esensi, kemerdekaan audien, dan kejujuran batas jernih (skor 3 untuk ketiganya), tetapi analogi papan warung masih kurang menjelaskan mengapa perlu QR (skor 2).
+
+**Adaptation/replay.** Saya menambah satu kalimat pada analogi tentang hal yang tidak bisa dilakukan papan biasa, yaitu mencatat jam otomatis dan merangkum pola per jam. Saya juga memindahkan keterangan "satu unit, tiga hari, penyebab belum diketahui" ke dekat grafik pada poster. Setelah perubahan ini saya belum mengujinya ulang pada pengamat lain.
+
+**Next practice.** Setiap kali menyebut angka kepada public, saya menulis penyebut dan batas datanya dalam kalimat yang sama, dan saya akan menguji ulang poster pada satu orang yang belum pernah melihatnya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 3 | Public dan pihak terdampak dipertimbangkan, tetapi saya baru menguji ke satu pengamat |
+| Objective & State | 3 | Objective berupa satu tindakan kecil dan state awal didukung data pengecekan, tetapi penyebab unit kosong belum diketahui |
+| Repertoire, Language & AI | 4 | Empat format, jargon diterjemahkan, batas data ada di semua format, dan AI dipakai dengan pemeriksaan accuracy serta penolakan klaim yang tidak berbukti |
+| Response & Adaptation | 3 | Dua perubahan berdasarkan feedback, tetapi belum diuji ulang |
+| Agreement, Action & Relationship | 4 | Ajakan kecil dan tidak memaksa, tidak ada tuduhan, dan ada rencana correction bila poster terlepas dari konteks |
+
+**Total: 17/20.**

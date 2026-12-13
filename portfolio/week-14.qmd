@@ -1,9 +1,9 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Selesai"
+self_score: "18/20"
+assessor_score: "Belum dinilai"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
@@ -18,8 +18,86 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting.** Kamis, 3 Desember 2026. Saya merancang spesifikasi kopilot untuk satu pesan tertulis kepada pengelola gedung kuliah yang meminta izin memasang stiker QR laporan status unit refill. Pesan ini belum saya kirim. Pengirimannya menunggu review pilot pada Jumat, 4 Desember 2026 pukul 16.00.
+
+**Persons dan relationship.** Penerima pesan adalah pengelola gedung (inisial G), yang menjaga tata kelola dan anggaran pemeliharaan. Ini kontak tertulis pertama saya kepada G. Pihak lain yang terdampak adalah petugas pengisi galon, yang tidak boleh terbaca disalahkan. Nama lengkap, lokasi unit, dan kontak tidak saya tulis di sini maupun saya berikan ke AI.
+
+**Objective dan initial state.** Objective saya, G membaca pesan dan bersedia memberi izin tertulis atau menjadwalkan 15 menit untuk mendengarkan penjelasan, tanpa merasa ditekan atau dituduh. State awal, izin belum ada, G setahu saya berhati-hati terhadap anggaran, dan data saya baru dari satu unit selama tiga hari (unit kosong lima dari sembilan pengecekan, dan pukul 12.00 kosong di ketiga hari).
+
+## Evidence
+
+**Spesifikasi kopilot.**
+
+| Bagian | Keputusan |
+| :--- | :--- |
+| Domain | Rekan kerja dan pelanggan (profesional) |
+| Tingkat risiko | Kuning untuk draf pesan ke G. Merah untuk konflik, penolakan, atau permintaan maaf, yang tidak saya serahkan ke AI |
+| Peran AI | Kopilot (penyusun draf), dibatasi pada struktur dan kosakata |
+| Kewenangan | Struktur dan perluasan kosakata. Tidak menyusun draf utuh |
+| Data minimum | Tujuan pesan, nada, deskripsi sistem tanpa nama, dan tiga angka. Tanpa nama, lokasi unit, atau transkrip |
+| Larangan | Nada agresif, janji palsu, penilaian karakter, klaim manfaat yang belum terbukti, dan kesimpulan penyebab unit kosong |
+
+**Prompt penting.** "Bantu saya menyusun struktur pesan singkat kepada pengelola gedung kuliah untuk meminta izin tertulis memasang stiker QR laporan status unit refill. Pakai bahasa sopan dan netral. Jangan menyimpulkan penyebab unit kosong, jangan menilai petugas, dan jangan menjanjikan hasil. Angka yang boleh dipakai hanya 9 pengecekan, 5 kosong, dan pukul 12.00 kosong di tiga hari pada satu unit."
+
+**Output AI.** AI mengusulkan urutan empat bagian (perkenalan singkat, temuan, permintaan, tawaran penjelasan) dan beberapa pilihan kata yang lebih sopan. Draf kalimatnya memuat tiga hal yang tidak saya pakai, yaitu klaim bahwa sistem akan mengurangi unit kosong, saran agar petugas menambah frekuensi pengisian, dan penutup yang meminta persetujuan segera.
+
+**Human revision.**
+- Saya menghapus klaim pengurangan unit kosong karena belum ada bukti dan hasil pilot belum ada.
+- Saya menghapus saran tentang petugas karena itu menyimpulkan penyebab yang belum saya ketahui dan bisa terbaca menyalahkan.
+- Saya mengganti penutup "segera" dengan tawaran 15 menit penjelasan, dan menyatakan saya akan menunggu bila izin belum memungkinkan.
+- Saya menambahkan janji saya sendiri bahwa sistem tidak menilai kinerja petugas, laporan tanpa nama, dan hasil dibagikan terbuka, karena AI tidak mengetahui janji ini.
+- Saya menambahkan bahwa stiker hanya dipasang setelah uji kecocokan laporan memenuhi ambang yang saya tetapkan.
+
+**Versi akhir pesan (setelah revisi manusia).**
+
+> Selamat siang, Bapak/Ibu. Saya Pelangi dari STI, kelas K-01. Saya meminta izin memasang stiker QR di tiga unit refill untuk uji coba laporan status air (Ada air, Kosong, Rusak). Pada satu unit selama tiga hari, dari sembilan pengecekan saya, unit kosong lima kali, tetapi penyebabnya belum saya ketahui. Laporan tidak memuat nama dan tidak menilai kinerja petugas, dan hasilnya akan saya bagikan terbuka. Stiker hanya dipasang setelah uji kecocokan laporan memenuhi ambang yang saya tetapkan. Saya menghargai masukan Bapak/Ibu dan petugas tentang jadwal pengisian, dan bila izin belum memungkinkan, saya akan menunggu. Bolehkah saya menjelaskannya dalam 15 menit? Terima kasih.
+
+**Privacy, authority, dan risk review.**
+- *Privacy.* Tidak ada nama, lokasi unit, kontak, atau transkrip yang diberikan ke AI. G disebut dengan inisial.
+- *Authority.* AI tidak berwenang menyatakan izin sudah ada, menjanjikan hasil, atau memutuskan apa yang dikatakan tentang petugas. Keputusan itu saya yang pegang.
+- *Risk.* Risiko terbesarnya kalimat tentang data terbaca sebagai tuduhan pada petugas. Mitigasinya, angka dicocokkan ke catatan saya, klaim manfaat dihapus, dan pesan dibaca ulang dari sudut pandang G.
+
+**Alasan tidak menggunakan lebih banyak AI.** AI tidak saya beri wewenang menyusun draf utuh, karena nada pesan kepada G menentukan relasi dan satu kata dapat mengubah makna data. AI juga tidak saya pakai untuk percakapan lanjutan bila G menolak atau petugas tersinggung. Situasi itu masuk kategori merah, jadi saya hadapi sendiri dengan mendengarkan langsung.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | G dipahami sebagai pengelola yang bertanggung jawab atas anggaran dan tata kelola, dengan kecenderungan berhati-hati (perkiraan dari posisi yang diketahui, bukan penilaian karakter). Petugas dilindungi dari kesan disalahkan, dan peran saya adalah mahasiswa yang mengusulkan dengan jujur tentang batas data. |
+| Objective & state | Objective-nya izin tertulis atau 15 menit pertemuan, yang keduanya boleh ditolak. State awalnya belum ada izin, belum ada hasil pilot, dan data baru satu unit tiga hari. |
+| Repertoire & language | AI dipakai untuk urutan paragraf dan pilihan kata yang lebih sopan. Nada akhir, janji, dan penyebutan data saya tetapkan sendiri. Angka disebut lengkap dengan penyebutnya agar tidak terbaca sebagai klaim umum. |
+| Response & adaptation | Tiga bagian draf AI saya tolak (klaim manfaat, saran tentang petugas, penutup "segera") dan lima perubahan saya buat. Reaksi G belum diketahui karena pesan belum dikirim. |
+| Agreement/action | Belum ada kesepakatan. Yang ada adalah permintaan yang terukur, yaitu izin tertulis atau 15 menit, dengan syarat bahwa stiker hanya dipasang setelah uji kecocokan. |
+| Relationship outcome | Belum dapat dinilai, karena pesan belum dikirim. Yang sudah dijaga adalah privacy (tanpa nama dan lokasi), tidak adanya tuduhan pada petugas, dan ruang bagi G untuk menolak. |
+
+## Penggunaan AI
+
+AI digunakan, dengan rincian berikut.
+
+- **Alat dan peran.** Claude berperan sebagai kopilot yang dibatasi pada struktur pesan dan pilihan kata. AI tidak menyusun draf utuh.
+- **Prompt atau instruksi penting.** Prompt pada bagian Evidence di atas, yang memuat larangan menyimpulkan penyebab, menilai petugas, dan menjanjikan hasil.
+- **Bagian output yang digunakan, diubah, atau ditolak.** Urutan empat bagian dan beberapa pilihan kata sopan dipakai. Perkenalan dan data saya ubah agar sesuai catatan saya. Klaim pengurangan unit kosong, saran tentang petugas, dan penutup meminta persetujuan segera saya tolak.
+- **Pemeriksaan accuracy, privacy, dan authority.** Angka dicek ke catatan pengecekan saya. Tidak ada nama, lokasi, atau transkrip yang diberikan ke AI. AI tidak diberi wewenang menyatakan izin atau menjanjikan hasil.
+- **Yang tetap saya pelajari sebagai manusia.** Menilai apakah sebuah kalimat tentang data akan terbaca sebagai tuduhan oleh orang yang bukan saya, dan memutuskan kapan tidak memakai AI sama sekali.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima.** Rekan yang membaca draf sebagai G (inisial A) menilai perkenalan dan permintaan jelas, tetapi frasa "tiga unit" terasa besar sebelum ada bukti bahwa sistemnya bekerja.
+
+**Adaptation/replay.** Saya menambahkan kalimat bahwa stiker hanya dipasang setelah uji kecocokan laporan memenuhi ambang yang saya tetapkan, sehingga izin yang diminta terbaca bersyarat. Setelah perubahan ini saya belum menguji ulang pada pembaca lain dan pesan belum dikirim.
+
+**Next practice.** Sebelum mengirim pesan yang dibantu AI, saya membaca setiap kalimat dengan menanyakan apakah ada orang yang bisa terbaca disalahkan, lalu menghapus atau mengganti kalimat itu.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | G dan petugas dipertimbangkan, nama disamarkan, dan tidak ada penilaian karakter oleh AI |
+| Objective & State | 4 | Objective dapat diperiksa (izin tertulis atau 15 menit), state awal didukung data pengecekan, dan batas data disebut terbuka |
+| Repertoire, Language & AI | 4 | Peran, kewenangan, dan larangan AI ditentukan, tiga bagian output ditolak, dan ada alasan tidak memakai lebih banyak AI |
+| Response & Adaptation | 3 | Satu feedback dan lima revisi, tetapi belum diuji ulang pada pembaca lain |
+| Agreement, Action & Relationship | 3 | Permintaan terukur, bersyarat, dan boleh ditolak, tetapi pesan belum dikirim sehingga belum ada kesepakatan |
+
+**Total: 18/20.**
